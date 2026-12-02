@@ -2,6 +2,12 @@
 
 **02/12/2026 | Versão inicial.** Este é o mapa único **do que aprender**, distinto do [perfil/evidências](LEARNING_PROFILE.md) e do [ledger estruturado de conceitos](data/cross-project-competencies.json), que registram **o que foi de fato visto, aplicado e transferido**.
 
+## Consolidação dos currículos antigos (02/12/2026)
+
+**Somente Connect Lab, KM One e Trevvos Commerce são frentes ativas de engenharia de software.** AcervoLab Academy (312 tópicos), Engenharia de Software Avançada (40 semanas) e Production Engineering Lab/OrderOps ficam como **acervo histórico e referência**, sem novos aplicativos didáticos obrigatórios.
+
+Veja [LEGACY_TRACKS_MIGRATION.md](LEGACY_TRACKS_MIGRATION.md) para a decisão e as lacunas; [data/legacy-curriculum-mapping.json](data/legacy-curriculum-mapping.json) liga os **312 tópicos e 40 semanas** aos três projetos. Ser mapeado **não significa estudado, implementado ou dominado**. Manter o histórico, as notas e evidências intactos.
+
 ## Princípio central
 
 **Cada fundamento tem um ID conceitual único.** Não devemos criar três aulas de BOLA, paralelismo, idempotência ou TDD porque o problema reaparece em Node, .NET ou NestJS. O problema real define **onde aplicar**; as diferenças de runtime, framework, ORM e cloud definem **o que aprender de novo**. Nenhum projeto fica bloqueado aguardando que outro termine.
