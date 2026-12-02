@@ -26,11 +26,15 @@ Modelar a distinção Produto interno vs Anúncio de canal (um produto pode apar
 
 | COM-002.1 | Escolheu C; raciocínio opcional não informado. Identificou baixa somente no SKU vendido do tenant A: saldos A 20 e 10, B 40. Reteste COM-002 aprovado no cenário proposto. | conceito validado nesta atividade |
 
+| COM-003 | Escolheu D, raciocínio opcional não informado. Identificou que a organização precisa ser determinada/validada no servidor a partir da identidade autenticada e autorização; não confiar em tenantId fornecido pelo cliente. | conceito validado nesta atividade |
+
 ### Decisões e hipóteses de domínio
 - Produto interno e anúncio externo são conceitos distintos. Estoque físico compartilhado no cenário didático; não duplicar saldo por anúncio. Autoridade sobre estoque e política de sincronização precisam ser definidas para o MVP; não pressupor Commerce como fonte universal se houver ERP externo.
 - Disponibilidade desejada e disponibilidade efetivamente publicada podem divergir. Overselling, reservas, idempotência e reconciliação serão estudados quando o fluxo exigir. Nenhuma implementação ou tecnologia adicional aprovada neste experimento.
 
 - SKU (Stock Keeping Unit) é identificador comercial interno de item controlável em estoque; não equivale a ID técnico, GTIN ou ID de anúncio. Variantes comercializáveis podem ter SKUs e saldos distintos. Unicidade por tenant é regra candidata do MVP, não requisito universal; validar escopo com domínio antes de implementar constraints.
 
+- Primeira fatia vertical proposta: catálogo de organização autorizada, cadastro e consulta de itens e unicidade de SKU por organização. Guard é mecanismo candidato, não substitui escopo de consultas e controles de persistência. Usuário pode pertencer a várias organizações; seleção fornecida pelo cliente exige validação de associação e permissão no servidor. Nenhuma implementação ainda.
+
 ### Próximo passo
-COM-003 — definir primeira fatia vertical de catálogo: cadastrar item comercializável para organização autenticada, consultar catálogo próprio e rejeitar SKU duplicado dentro da organização. Proposta inicial de modelagem Organization, Product e ProductVariant; sem marketplaces, estoque transacional ou IA nesta primeira fatia. Investigar como estabelecer tenant confiável no servidor (associação autenticada, não confiar em tenantId do corpo). Reteste conceitual de autorização antes de verificar/criar repositório e fundação NestJS. Nenhuma implementação, infraestrutura ou domínio integral atribuído.
+COM-004 — iniciar fundação profissional: inventariar ferramentas Node/npm/Git e verificar se existe diretório/repositório Commerce em C:\dev\PROJETOS e no GitHub antes de scaffold. Proposta de repositório separado trevvos-commerce, privado, independente de KM One e Azure; nome e existência não assumidos. Estudante executa comandos somente de leitura, informa saídas; verificar versão LTS suportada e CLI NestJS antes de escolher versão fixada, gerar projeto e definir primeiro módulo. Não instalar, sobrescrever, criar remoto ou provisionar ainda. Nenhum domínio integral atribuído.
