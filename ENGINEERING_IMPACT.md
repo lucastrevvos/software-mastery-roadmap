@@ -9,7 +9,7 @@ Ela não substitui o roadmap técnico e não cria uma rotina paralela de "person
 ## Objetivos de longo prazo
 
 1. **Microsoft MVP — Developer Technologies**
-   - direção principal: .NET, software architecture, Azure e applied AI;
+   - direção principal: Node.js/TypeScript, software architecture, Azure e applied AI; categoria de reconhecimento a reavaliar conforme contribuição real;
 2. **GitHub Star**
    - objetivo secundário de longo prazo, dependente de open source útil e adoção real;
 3. Docker Captain, CNCF Ambassador, AWS Hero ou outros programas só entram se o trabalho técnico naturalmente convergir para esses ecossistemas.
@@ -91,7 +91,7 @@ Pode gerar:
 
 **Destino atual:** projeto/case técnico.
 
-Pode gerar conteúdo quando problemas reais de .NET, Angular, PostgreSQL, Azure, autenticação, deploy, observabilidade ou arquitetura aparecerem durante a evolução.
+Pode gerar conteúdo quando problemas reais de Node.js, TypeScript, PostgreSQL, Azure, autenticação, deploy, observabilidade ou arquitetura aparecerem durante a evolução.
 
 ### Eirene Nexus
 
@@ -112,6 +112,10 @@ Pode gerar conteúdo quando problemas reais de .NET, Angular, PostgreSQL, Azure,
 **Destino atual:** produto real / case técnico.
 
 O valor público está principalmente nas decisões, trade-offs, testes, Android, OCR/acessibilidade, operação e evolução arquitetural — não na necessidade de abrir todo o código.
+
+## Direção profissional vigente (02/12/2026)
+
+[Plano estratégico](docs/CAREER_STRATEGY.md): foco em backend Node.js/TypeScript e recolocação, KM One MVP em produção, Trevvos Commerce e Connect Lab. Forge, Eirene e AssetOps permanecem referências históricas, sem agenda independente. Portfólio principal: KM One, Trevvos Commerce e trevvos.com.br. Reconhecimento e certificação Azure são consequências de prática e contribuição verificáveis.
 
 ## Fase atual do roadmap
 
