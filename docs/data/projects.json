@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": "1.1.0",
-    "updatedAt": "2026-11-19",
+    "updatedAt": "2026-12-02",
     "purpose": "Camada de projetos aplicados do roadmap: estratégia, arquitetura, requisitos praticados, evidências, progresso e próximos gates.",
-    "learningModel": "Domínio de conteúdos retirados como módulos soltos do roadmap é desenvolvido e verificado dentro de Jungle iGaming e KM One. Tags em andamento indicam prática e progresso, não conclusão ou domínio. Certificações externas permanecem independentes."
+    "learningModel": "Três frentes ativas: Connect Lab, KM One Node.js MVP primeiro e Trevvos Commerce NestJS. Projetos históricos preservados; prática não implica domínio."
   },
   "principles": [
     "Projeto deve transformar conhecimento em evidência prática, não apenas repetir tutorial.",
@@ -16,12 +16,344 @@
   ],
   "projects": [
     {
-      "id": "jungle-igaming-nestjs-lab",
-      "title": "Jungle iGaming — Backend Challenge Lab (NestJS)",
-      "kind": "technical-challenge-and-mastery-lab",
+      "id": "connect-lab",
+      "title": "Connect Lab — Fundamentos Node.js",
+      "kind": "engineering-learning",
       "status": "in-progress",
       "featuredCurrent": true,
       "priority": "high",
+      "updatedAt": "2026-12-02",
+      "purpose": "Aprofundar fundamentos e runtime isoladamente",
+      "careerContext": "Frente ativa da estratégia Node.js",
+      "goal": "Aprofundar fundamentos e runtime isoladamente",
+      "stack": {
+        "backend": [
+          "Node.js",
+          "TypeScript"
+        ]
+      },
+      "requirements": [],
+      "architecture": {
+        "local": [],
+        "aws": [],
+        "azure": []
+      },
+      "strategy": [
+        "Preservar progresso existente; aplicar DECA e registrar evidências."
+      ],
+      "phases": [],
+      "progress": {
+        "percent": null,
+        "currentPhase": "Continuidade",
+        "currentTask": "Continuar do progresso registrado em connect-lab/PROGRESS.md",
+        "nextTasks": [],
+        "completedEvidence": []
+      },
+      "learningTracks": [],
+      "learningApproach": "Consultar currículo transversal e ledger; não declarar domínio sem evidência."
+    },
+    {
+      "id": "km-one-product",
+      "title": "KM One — Produto Android para Motoristas",
+      "kind": "real-product-and-engineering-lab",
+      "status": "in-progress",
+      "featuredCurrent": true,
+      "priority": "high",
+      "updatedAt": "2026-12-02",
+      "purpose": "Produto Android nativo que ajuda motoristas de Uber/99 a avaliar ofertas e métricas de viagem; integrações e backend profissional evoluem por necessidades reais.",
+      "careerContext": "Produto real da Trevvos e laboratório de arquitetura, produto mobile e engenharia de software.",
+      "goal": "Publicar o menor backend Node.js seguro na Azure e evoluir engenharia pelo DECA.",
+      "stack": {
+        "mobile": [
+          "Android nativo",
+          "Kotlin",
+          "AccessibilityService",
+          "MediaProjection/OCR",
+          "Overlay"
+        ],
+        "backendPlanned": [
+          "Node.js",
+          "TypeScript (preferência)",
+          "Framework a decidir após auditoria"
+        ],
+        "dataPlanned": [
+          "Banco a confirmar após auditoria"
+        ],
+        "cloudPlanned": [
+          "Azure"
+        ],
+        "integrationsPlanned": [
+          "WhatsApp",
+          "Parceiros e serviços ao motorista"
+        ]
+      },
+      "requirements": [
+        {
+          "id": "android",
+          "title": "Android nativo",
+          "status": "in-progress",
+          "evidence": "Aplicativo funcional em evolução."
+        },
+        {
+          "id": "offer-analysis",
+          "title": "Ofertas e R$/km",
+          "status": "in-progress",
+          "evidence": "Regras de detecção/avaliação de ofertas Uber/99 trabalhadas no aplicativo."
+        },
+        {
+          "id": "ocr",
+          "title": "OCR e acessibilidade",
+          "status": "in-progress",
+          "evidence": "MediaProjection, AccessibilityService e overlay explorados; fluxo de publicação exige adequação."
+        },
+        {
+          "id": "testing",
+          "title": "Testes fechados",
+          "status": "covered",
+          "evidence": "Ciclo de 12 testers por 14 dias relatado."
+        },
+        {
+          "id": "play-store",
+          "title": "Google Play",
+          "status": "covered",
+          "evidence": "Aplicativo publicado na Google Play conforme relato do proprietário."
+        },
+        {
+          "id": "nestjs",
+          "title": "Backend Node.js — MVP",
+          "status": "not-started",
+          "evidence": "Backend .NET histórico em auditoria; implementação Node.js e deploy não confirmados; framework ainda em decisão."
+        },
+        {
+          "id": "azure",
+          "title": "PostgreSQL/Neon + Azure",
+          "status": "not-started",
+          "evidence": "Arquitetura e deploy backend previstos."
+        },
+        {
+          "id": "whatsapp",
+          "title": "WhatsApp e parceiros",
+          "status": "not-started",
+          "evidence": "Funcionalidades de integração planejadas."
+        }
+      ],
+      "architecture": {
+        "local": [
+          "App Android/Kotlin",
+          "Captura/acessibilidade/OCR",
+          "Regras de avaliação de viagens"
+        ],
+        "aws": [],
+        "azure": [
+          "Backend Node.js mínimo (planejado)",
+          "Banco a confirmar",
+          "Azure como cloud principal"
+        ]
+      },
+      "strategy": [
+        "Preservar Android publicado e código .NET histórico.",
+        "Auditar contratos e regras antes de migrar.",
+        "Publicar MVP seguro antes de arquitetura avançada.",
+        "Evoluir por evidências; experimentos de falha e carga isolados de produção real."
+      ],
+      "phases": [
+        {
+          "order": 0,
+          "title": "App Android, detecção de ofertas e R$/km",
+          "status": "in-progress",
+          "progress": null
+        },
+        {
+          "order": 1,
+          "title": "Testes, UX e adequação à Google Play",
+          "status": "in-progress",
+          "progress": null
+        },
+        {
+          "order": 2,
+          "title": "Auditoria .NET → MVP Node.js → publicação Azure",
+          "status": "not-started",
+          "progress": null
+        },
+        {
+          "order": 3,
+          "title": "Integrações WhatsApp e parceiros",
+          "status": "not-started",
+          "progress": null
+        },
+        {
+          "order": 4,
+          "title": "Observabilidade e evolução arquitetural",
+          "status": "not-started",
+          "progress": null
+        },
+        {
+          "order": 5,
+          "title": "Full-stack web, somente quando útil",
+          "status": "not-started",
+          "progress": null
+        },
+        {
+          "order": 6,
+          "title": "AI Engineering e avaliação de integrações",
+          "status": "not-started",
+          "progress": null
+        },
+        {
+          "order": 7,
+          "title": "Mensageria e serviços independentes, se necessários",
+          "status": "not-started",
+          "progress": null
+        },
+        {
+          "order": 8,
+          "title": "Defesa arquitetural e portfólio de produção",
+          "status": "not-started",
+          "progress": null
+        }
+      ],
+      "progress": {
+        "percent": null,
+        "currentPhase": "Auditoria e definição do MVP Node.js",
+        "currentTask": "Auditoria local somente leitura pelo Codex; relatório pendente.",
+        "nextTasks": [
+          "Validar relatório e contratos Android",
+          "Escolher menor escopo e framework",
+          "Implementar e testar MVP",
+          "Publicar com segurança na Azure"
+        ],
+        "completedEvidence": [
+          "Ciclo de testes fechados com 12 participantes por 14 dias.",
+          "App Android com avaliação de ofertas e técnicas de captura já trabalhadas."
+        ]
+      },
+      "learningTracks": [
+        {
+          "topic": "Android nativo, Kotlin, OCR e UX",
+          "status": "in-progress",
+          "when": "Atual",
+          "note": "Aplicativo em evolução; OCR, acessibilidade, ofertas e métricas são trabalhados no produto."
+        },
+        {
+          "topic": "Testes de dispositivo, Play Store e conformidade",
+          "status": "in-progress",
+          "when": "Atual",
+          "note": "Houve ciclo de testes fechados; adequação de políticas e publicação ainda exigem trabalho."
+        },
+        {
+          "topic": "API Node.js, contratos e evolução modular",
+          "status": "not-started",
+          "when": "Futuro backend",
+          "note": "Framework a decidir; arquitetura modular avançada não é requisito inicial."
+        },
+        {
+          "topic": "PostgreSQL/Neon e modelagem de dados",
+          "status": "not-started",
+          "when": "Futuro backend",
+          "note": "Persistência e migrações planejadas para serviços do KM One."
+        },
+        {
+          "topic": "Autenticação, autorização e segurança",
+          "status": "not-started",
+          "when": "Futuro backend",
+          "note": "Entregas profissionais a implementar quando o backend começar."
+        },
+        {
+          "topic": "DDD, C4, ADRs e evolução arquitetural",
+          "status": "not-started",
+          "when": "Quando necessário",
+          "note": "Definir módulos e decisões com requisitos reais antes de considerar microsserviços."
+        },
+        {
+          "topic": "CI/CD, GitHub Actions e Docker",
+          "status": "not-started",
+          "when": "Futuro backend",
+          "note": "Fluxos automatizados, testes e deploy conforme o backend for entregue."
+        },
+        {
+          "topic": "Azure, operação e ambientes",
+          "status": "not-started",
+          "when": "Futuro backend",
+          "note": "Deploy/Key Vault/monitoramento são metas da infraestrutura futura, não evidências concluídas."
+        },
+        {
+          "topic": "Observabilidade, logs e métricas",
+          "status": "not-started",
+          "when": "Futuro backend",
+          "note": "Introduzir logs estruturados e health checks; tracing distribuído se existirem fronteiras de serviço."
+        },
+        {
+          "topic": "Integração, filas e resiliência distribuída",
+          "status": "not-started",
+          "when": "Condicional",
+          "note": "Idempotência, Outbox/Inbox, RabbitMQ e outros padrões apenas se a arquitetura demandar."
+        },
+        {
+          "topic": "Frontend web e fluxos full stack",
+          "status": "not-started",
+          "when": "Condicional",
+          "note": "Usar React/TypeScript quando houver painel web justificável para o produto."
+        },
+        {
+          "topic": "LLMs, RAG, agentes, avaliações e LLMOps",
+          "status": "not-started",
+          "when": "Futuro IA",
+          "note": "Somente em funcionalidades úteis, como suporte/contexto ao motorista, com segurança, testes e custo controlado."
+        },
+        {
+          "topic": "Defesa de arquitetura e portfólio",
+          "status": "not-started",
+          "when": "Evolução",
+          "note": "Criar evidências de decisões, incidentes e trade-offs em vez de um capstone fictício."
+        }
+      ],
+      "learningApproach": "MVP primeiro, DECA contínuo, 24 competências avançadas obrigatórias na formação, adoção em produção condicional."
+    },
+    {
+      "id": "trevvos-commerce",
+      "title": "Trevvos Commerce — NestJS",
+      "kind": "engineering-learning",
+      "status": "in-progress",
+      "featuredCurrent": true,
+      "priority": "high",
+      "updatedAt": "2026-12-02",
+      "purpose": "Produto real e engenharia de domínio e arquitetura",
+      "careerContext": "Frente ativa da estratégia Node.js",
+      "goal": "Produto real e engenharia de domínio e arquitetura",
+      "stack": {
+        "backend": [
+          "Node.js",
+          "TypeScript",
+          "NestJS"
+        ]
+      },
+      "requirements": [],
+      "architecture": {
+        "local": [],
+        "aws": [],
+        "azure": []
+      },
+      "strategy": [
+        "Preservar progresso existente; aplicar DECA e registrar evidências."
+      ],
+      "phases": [],
+      "progress": {
+        "percent": null,
+        "currentPhase": "Continuidade",
+        "currentTask": "Continuar COM-002 e conciliar progresso local",
+        "nextTasks": [],
+        "completedEvidence": []
+      },
+      "learningTracks": [],
+      "learningApproach": "Consultar currículo transversal e ledger; não declarar domínio sem evidência."
+    },
+    {
+      "id": "jungle-igaming-nestjs-lab",
+      "title": "Jungle iGaming — Backend Challenge Lab (NestJS)",
+      "kind": "technical-challenge-and-mastery-lab",
+      "status": "archived",
+      "featuredCurrent": false,
+      "priority": "low",
       "startedAt": "2026-11-15",
       "updatedAt": "2026-11-18T23:51:00-03:00",
       "purpose": "Usar o desafio backend da Jungle Gaming como laboratório prático de engenharia: domínio financeiro, TDD, concorrência, atomicidade, idempotência e decisões arquiteturais documentadas.",
@@ -243,261 +575,6 @@
         }
       ],
       "learningApproach": "Laboratório de backend financeiro. Cada competência só avança de planejada para comprovada após código, testes, incidentes e evidências verificáveis."
-    },
-    {
-      "id": "km-one-product",
-      "title": "KM One — Produto Android para Motoristas",
-      "kind": "real-product-and-engineering-lab",
-      "status": "in-progress",
-      "featuredCurrent": true,
-      "priority": "high",
-      "updatedAt": "2026-11-18T23:51:00-03:00",
-      "purpose": "Produto Android nativo que ajuda motoristas de Uber/99 a avaliar ofertas e métricas de viagem; integrações e backend profissional evoluem por necessidades reais.",
-      "careerContext": "Produto real da Trevvos e laboratório de arquitetura, produto mobile e engenharia de software.",
-      "goal": "Aprimorar o aplicativo Android, resolver requisitos de distribuição e evoluir seletivamente backend, dados e integrações sem antecipar complexidade desnecessária.",
-      "stack": {
-        "mobile": [
-          "Android nativo",
-          "Kotlin",
-          "AccessibilityService",
-          "MediaProjection/OCR",
-          "Overlay"
-        ],
-        "backendPlanned": [
-          "Node.js",
-          "TypeScript",
-          "NestJS"
-        ],
-        "dataPlanned": [
-          "PostgreSQL/Neon"
-        ],
-        "cloudPlanned": [
-          "Azure"
-        ],
-        "integrationsPlanned": [
-          "WhatsApp",
-          "Parceiros e serviços ao motorista"
-        ]
-      },
-      "requirements": [
-        {
-          "id": "android",
-          "title": "Android nativo",
-          "status": "in-progress",
-          "evidence": "Aplicativo funcional em evolução."
-        },
-        {
-          "id": "offer-analysis",
-          "title": "Ofertas e R$/km",
-          "status": "in-progress",
-          "evidence": "Regras de detecção/avaliação de ofertas Uber/99 trabalhadas no aplicativo."
-        },
-        {
-          "id": "ocr",
-          "title": "OCR e acessibilidade",
-          "status": "in-progress",
-          "evidence": "MediaProjection, AccessibilityService e overlay explorados; fluxo de publicação exige adequação."
-        },
-        {
-          "id": "testing",
-          "title": "Testes fechados",
-          "status": "covered",
-          "evidence": "Ciclo de 12 testers por 14 dias relatado."
-        },
-        {
-          "id": "play-store",
-          "title": "Google Play",
-          "status": "in-progress",
-          "evidence": "Publicação/revisão requer resolução de disclosure e políticas aplicáveis."
-        },
-        {
-          "id": "nestjs",
-          "title": "Backend NestJS",
-          "status": "not-started",
-          "evidence": "Stack planejada para evolução backend; não confundir projeto Android ativo com backend implantado."
-        },
-        {
-          "id": "azure",
-          "title": "PostgreSQL/Neon + Azure",
-          "status": "not-started",
-          "evidence": "Arquitetura e deploy backend previstos."
-        },
-        {
-          "id": "whatsapp",
-          "title": "WhatsApp e parceiros",
-          "status": "not-started",
-          "evidence": "Funcionalidades de integração planejadas."
-        }
-      ],
-      "architecture": {
-        "local": [
-          "App Android/Kotlin",
-          "Captura/acessibilidade/OCR",
-          "Regras de avaliação de viagens"
-        ],
-        "aws": [],
-        "azure": [
-          "Backend NestJS + PostgreSQL/Neon (planejado)",
-          "Deploy de serviços quando necessário"
-        ]
-      },
-      "strategy": [
-        "Manter o produto Android em funcionamento e validar entrega/distribuição.",
-        "Separar claramente funcionalidades implementadas das planejadas.",
-        "Evoluir backend como monólito modular NestJS antes de considerar microsserviços.",
-        "Utilizar incidentes reais como casos de estudo de arquitetura e testes."
-      ],
-      "phases": [
-        {
-          "order": 0,
-          "title": "App Android, detecção de ofertas e R$/km",
-          "status": "in-progress",
-          "progress": null
-        },
-        {
-          "order": 1,
-          "title": "Testes, UX e adequação à Google Play",
-          "status": "in-progress",
-          "progress": null
-        },
-        {
-          "order": 2,
-          "title": "Backend NestJS + PostgreSQL/Neon",
-          "status": "not-started",
-          "progress": null
-        },
-        {
-          "order": 3,
-          "title": "Integrações WhatsApp e parceiros",
-          "status": "not-started",
-          "progress": null
-        },
-        {
-          "order": 4,
-          "title": "Observabilidade e evolução arquitetural",
-          "status": "not-started",
-          "progress": null
-        },
-        {
-          "order": 5,
-          "title": "Full-stack web, somente quando útil",
-          "status": "not-started",
-          "progress": null
-        },
-        {
-          "order": 6,
-          "title": "AI Engineering e avaliação de integrações",
-          "status": "not-started",
-          "progress": null
-        },
-        {
-          "order": 7,
-          "title": "Mensageria e serviços independentes, se necessários",
-          "status": "not-started",
-          "progress": null
-        },
-        {
-          "order": 8,
-          "title": "Defesa arquitetural e portfólio de produção",
-          "status": "not-started",
-          "progress": null
-        }
-      ],
-      "progress": {
-        "percent": null,
-        "currentPhase": "Aplicativo Android e conformidade de distribuição",
-        "currentTask": "Evoluir as funcionalidades Android e resolver requisitos de publicação; backend NestJS permanece planejado.",
-        "nextTasks": [
-          "Validar fluxo Android e precisão das métricas",
-          "Revisar disclosure/políticas para distribuição",
-          "Planejar primeiro recorte da API NestJS"
-        ],
-        "completedEvidence": [
-          "Ciclo de testes fechados com 12 participantes por 14 dias.",
-          "App Android com avaliação de ofertas e técnicas de captura já trabalhadas."
-        ]
-      },
-      "learningTracks": [
-        {
-          "topic": "Android nativo, Kotlin, OCR e UX",
-          "status": "in-progress",
-          "when": "Atual",
-          "note": "Aplicativo em evolução; OCR, acessibilidade, ofertas e métricas são trabalhados no produto."
-        },
-        {
-          "topic": "Testes de dispositivo, Play Store e conformidade",
-          "status": "in-progress",
-          "when": "Atual",
-          "note": "Houve ciclo de testes fechados; adequação de políticas e publicação ainda exigem trabalho."
-        },
-        {
-          "topic": "API NestJS, DTOs e arquitetura modular",
-          "status": "not-started",
-          "when": "Futuro backend",
-          "note": "Prevista uma API Node/Nest modular; não afirmar que o backend foi implantado."
-        },
-        {
-          "topic": "PostgreSQL/Neon e modelagem de dados",
-          "status": "not-started",
-          "when": "Futuro backend",
-          "note": "Persistência e migrações planejadas para serviços do KM One."
-        },
-        {
-          "topic": "Autenticação, autorização e segurança",
-          "status": "not-started",
-          "when": "Futuro backend",
-          "note": "Entregas profissionais a implementar quando o backend começar."
-        },
-        {
-          "topic": "DDD, C4, ADRs e evolução arquitetural",
-          "status": "not-started",
-          "when": "Quando necessário",
-          "note": "Definir módulos e decisões com requisitos reais antes de considerar microsserviços."
-        },
-        {
-          "topic": "CI/CD, GitHub Actions e Docker",
-          "status": "not-started",
-          "when": "Futuro backend",
-          "note": "Fluxos automatizados, testes e deploy conforme o backend for entregue."
-        },
-        {
-          "topic": "Azure, operação e ambientes",
-          "status": "not-started",
-          "when": "Futuro backend",
-          "note": "Deploy/Key Vault/monitoramento são metas da infraestrutura futura, não evidências concluídas."
-        },
-        {
-          "topic": "Observabilidade, logs e métricas",
-          "status": "not-started",
-          "when": "Futuro backend",
-          "note": "Introduzir logs estruturados e health checks; tracing distribuído se existirem fronteiras de serviço."
-        },
-        {
-          "topic": "Integração, filas e resiliência distribuída",
-          "status": "not-started",
-          "when": "Condicional",
-          "note": "Idempotência, Outbox/Inbox, RabbitMQ e outros padrões apenas se a arquitetura demandar."
-        },
-        {
-          "topic": "Frontend web e fluxos full stack",
-          "status": "not-started",
-          "when": "Condicional",
-          "note": "Usar React/TypeScript quando houver painel web justificável para o produto."
-        },
-        {
-          "topic": "LLMs, RAG, agentes, avaliações e LLMOps",
-          "status": "not-started",
-          "when": "Futuro IA",
-          "note": "Somente em funcionalidades úteis, como suporte/contexto ao motorista, com segurança, testes e custo controlado."
-        },
-        {
-          "topic": "Defesa de arquitetura e portfólio",
-          "status": "not-started",
-          "when": "Evolução",
-          "note": "Criar evidências de decisões, incidentes e trade-offs em vez de um capstone fictício."
-        }
-      ],
-      "learningApproach": "Produto Android real. A atividade atual não prova entrega do backend; tecnologias futuras entram conforme valor de produto, emprego e necessidade arquitetural."
     }
   ]
 }
