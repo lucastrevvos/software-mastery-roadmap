@@ -26,8 +26,8 @@
   },
   "statusSemantics": {
     "planejado-no-curriculo-unico": "Conteudo mapeado a um projeto ativo; implementacao, dominio e retencao NAO confirmados",
-    "condicional-sem-demanda-atual": "Referencia opcional; nao exige laboratorio/stack separado",
-    "condicional-conforme-requisito": "Abordar caso apareca problema real; nao introduzir tecnologia artificialmente"
+    "condicional-sem-demanda-atual": "Status legado: no currículo unificado os fundamentos de matemática/ML e Python aplicado podem ser praticados no Connect Lab sem novo projeto.",
+    "condicional-conforme-requisito": "Status legado: adoção na arquitetura de produção depende de justificativa. O estudo de competências avançadas é obrigatório conforme ADVANCED_COMPETENCY_COVERAGE.md."
   },
   "policy": [
     "Preservar curriculos, progresso, desafios e teoria originais para consulta.",
@@ -35,7 +35,7 @@
     "Nenhum outro produto deve ser criado apenas para cobrir conteudo legado.",
     "Aprendizagem principal em Connect Lab, KM One ou Trevvos Commerce; tecnologias diferentes ensinam somente suas diferencas.",
     "Aplicar Azure como nuvem prioritária nos produtos reais, salvo decisao especifica posterior; sem provisionar recursos nesta migracao.",
-    "ML/Python profundo, Oracle PL/SQL, extracao de microservicos e Kubernetes nao viram pre-requisitos automaticos."
+    "Kubernetes, CQRS, MongoDB, engenharias distribuidas e praticas de IA/LLMOps sao compromissos de aprendizagem na matriz ADVANCED_COMPETENCY_COVERAGE.md; exercicios isolados quando a arquitetura de producao nao exigir. Oracle PL/SQL, Flutter e robotica especializados permanecem fora do foco."
   ],
   "acervoLab": {
     "disciplines": [
@@ -1072,7 +1072,7 @@
         "alsoApplies": [
           "trevvos-commerce"
         ],
-        "curriculumStatus": "condicional-sem-demanda-atual",
+        "curriculumStatus": "planejado-no-curriculo-unico",
         "topics": [
           {
             "id": "ACV-502-T01",
@@ -1136,7 +1136,7 @@
         "alsoApplies": [
           "trevvos-commerce"
         ],
-        "curriculumStatus": "condicional-sem-demanda-atual",
+        "curriculumStatus": "planejado-no-curriculo-unico",
         "topics": [
           {
             "id": "ACV-503-T01",
@@ -1961,7 +1961,7 @@
         "alsoApplies": [
           "km-one"
         ],
-        "curriculumStatus": "condicional-conforme-requisito"
+        "curriculumStatus": "planejado-no-curriculo-unico"
       },
       {
         "id": "ADV-W37",
@@ -2008,5 +2008,14 @@
         "curriculumStatus": "planejado-no-curriculo-unico"
       }
     ]
+  },
+  "advancedCoverage": {
+    "path": "docs/ADVANCED_COMPETENCY_COVERAGE.md",
+    "requiredPractice": true,
+    "status": "planejado-nao-comprovado",
+    "projectCount": 3,
+    "items": 24,
+    "productionAdoption": "somente-com-justificativa",
+    "note": "Aprender e experimentar sao obrigatorios; deploy de tecnologia nao e. Nao criar quarta frente."
   }
 }
