@@ -4,6 +4,10 @@
 
 Este documento é o **perfil pedagógico de conceitos** usado em paralelo por **Connect Lab (Node.js)**, **KM One (C#/.NET)** e **Trevvos Commerce (NestJS/TypeScript)**. Não é currículo profissional nem substitui histórico de entregas. O objetivo é **aprender o fundamento uma vez, consolidar e transferir**, não repetir a mesma aula em três chats.
 
+## Cursos legados absorvidos
+
+Os currículos **AcervoLab Academy**, **Engenharia de Software Avançada · 40 semanas** e o laboratório **Production Engineering / OrderOps** são agora referências históricas, não frentes ativas de estudo. Consultar [a decisão e as lacunas](LEGACY_TRACKS_MIGRATION.md) e o [mapeamento de 312 tópicos e 40 semanas](data/legacy-curriculum-mapping.json) sem contar itens mapeados como aprendidos.
+
 ## Diretriz transversal (obrigatória para tutor e agentes)
 1. **Antes de ensinar**, ler o ledger e o progresso da trilha atual. Procurar o conceito **pelo identificador conceitual**, não pelo nome da linguagem.
 2. **Já apresentado:** “Isso é X, vimos em Y”; uma checagem curta de lembrança se necessário. **Já reconhecido:** não repetir aula introdutória. **Praticado com ajuda:** colocar em uso e investigar diferenças reais. **Demonstrado/transferido:** ir direto ao problema novo; retestar apenas se houver erro, perda de retenção ou risco relevante.
