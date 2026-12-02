@@ -30,6 +30,8 @@ Modelar a distinção Produto interno vs Anúncio de canal (um produto pode apar
 
 | COM-004 | Inventário local reportado: Node v24.15.0, npm 11.12.1, Git 2.49.0.windows.1, sem diretório correspondente aos glob patterns commerce/Commerce em C:\\dev\\PROJETOS. Node 24 LTS compatível com Nest CLI 12 conforme documentação oficial; versões de patch devem ser revistas antes do deploy. | inventário validado; scaffold pendente |
 
+| COM-005 | Escolheu C corretamente; raciocínio opcional não informado. Listagem local confirma scaffold trevvos-commerce v0.0.1 em C:\\dev\\PROJETOS, src/test/node_modules e package-lock.json. Manifesto ESM, Nest ^12.0.1, TS ^6.0.2, Vitest ^4.1.2, Oxlint, platform-express; versões declaradas, não exatas instaladas. AGENTS.md presente apesar de skip-skills; .gitignore e .git ausentes na listagem. Build, testes, conteúdo dos fontes e execução ainda não comprovados. | conceito e scaffold validados; baseline pendente |
+
 ### Decisões e hipóteses de domínio
 - Produto interno e anúncio externo são conceitos distintos. Estoque físico compartilhado no cenário didático; não duplicar saldo por anúncio. Autoridade sobre estoque e política de sincronização precisam ser definidas para o MVP; não pressupor Commerce como fonte universal se houver ERP externo.
 - Disponibilidade desejada e disponibilidade efetivamente publicada podem divergir. Overselling, reservas, idempotência e reconciliação serão estudados quando o fluxo exigir. Nenhuma implementação ou tecnologia adicional aprovada neste experimento.
@@ -40,5 +42,7 @@ Modelar a distinção Produto interno vs Anúncio de canal (um produto pode apar
 
 - Fundação proposta: Nest CLI 12.0.15 fixada no comando npx, TypeScript estrito (default do Nest 12 com exceção strictPropertyInitialization), ESM e testes padrão Vitest; sem Observe ou agent skills inicialmente; Git iniciado explicitamente pelo estudante depois de revisar scaffold. npm lockfile será versionado, npm ci em CI; não confundir CLI pin com pin de todas as dependências. Fontes: https://docs.nestjs.com/cli/usages ; https://docs.nestjs.com/migration-guide ; https://nodejs.org/en/about/previous-releases .
 
+- Scaffold local confirmado. Antes de git add/commit, revisar/criar .gitignore (node_modules, dist, coverage, arquivos de ambiente/segredos, logs), revisar AGENTS.md e README, verificar dependências efetivas e baseline de qualidade. private:true impede publicação npm normal, não torna repositório GitHub privado. Não executar nest deploy automaticamente. Nenhuma infraestrutura AWS criada.
+
 ### Próximo passo
-COM-005 — criar scaffold local apenas se diretório exato não existir: npx --yes @nestjs/cli@12.0.15 new trevvos-commerce --package-manager npm --type esm --strict --no-observe --skip-skills --skip-git --no-interactive. Inspecionar package.json, src e lockfile e executar build/test em etapa seguinte; sem iniciar servidor nem criar remoto ainda. Escolha proposta de ESM/Vitest explicitada, não competência dominada. Verificar saída real antes de registrar scaffold concluído.
+COM-006 — bootstrap e baseline de compilação: ler src/main.ts, src/app.module.ts e tsconfig.build.json; executar npm run build e listar dist (se build passar). Interpretar entrypoint, root module, criação da aplicação e início do listener; não iniciar servidor antes de confirmar binding/porta; não editar ou versionar ainda. Em etapa seguinte, validar unit/E2E/lint e preparar .gitignore/Git. Estudante executa e envia evidências. Nenhum domínio integral atribuído.
