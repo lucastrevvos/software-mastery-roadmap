@@ -1,5 +1,7 @@
 # Software Mastery Roadmap
 
+> **Perfil unificado de aprendizagem (DECA):** [Abrir perfil transversal](docs/LEARNING_PROFILE.md) · [Ledger de competências por conceito](docs/data/cross-project-competencies.json). Connect Lab, KM One e Trevvos Commerce compartilham um único histórico conceitual: sem repetir fundamentos conhecidos; transferência entre stacks com evidência; nenhuma competência marcada como dominada só por quiz ou trabalho do Codex.
+
 Repositório oficial da formação **Full Stack Software Architect & Cloud Engineer** e do **Programming Mastery Lab**.
 
 Este repositório é a fonte da verdade para quatro coisas diferentes:
