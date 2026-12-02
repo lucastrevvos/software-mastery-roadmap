@@ -24,6 +24,8 @@ Modelar a distinção Produto interno vs Anúncio de canal (um produto pode apar
 
 | COM-002 | Escolheu C corretamente, mas declarou desconhecer SKU. Unicidade por tenant no catálogo interno compreendida na alternativa; significado de SKU e aplicação em variantes requerem reforço e reteste. | validação parcial; reteste pendente |
 
+| COM-002.1 | Escolheu C; raciocínio opcional não informado. Identificou baixa somente no SKU vendido do tenant A: saldos A 20 e 10, B 40. Reteste COM-002 aprovado no cenário proposto. | conceito validado nesta atividade |
+
 ### Decisões e hipóteses de domínio
 - Produto interno e anúncio externo são conceitos distintos. Estoque físico compartilhado no cenário didático; não duplicar saldo por anúncio. Autoridade sobre estoque e política de sincronização precisam ser definidas para o MVP; não pressupor Commerce como fonte universal se houver ERP externo.
 - Disponibilidade desejada e disponibilidade efetivamente publicada podem divergir. Overselling, reservas, idempotência e reconciliação serão estudados quando o fluxo exigir. Nenhuma implementação ou tecnologia adicional aprovada neste experimento.
@@ -31,4 +33,4 @@ Modelar a distinção Produto interno vs Anúncio de canal (um produto pode apar
 - SKU (Stock Keeping Unit) é identificador comercial interno de item controlável em estoque; não equivale a ID técnico, GTIN ou ID de anúncio. Variantes comercializáveis podem ter SKUs e saldos distintos. Unicidade por tenant é regra candidata do MVP, não requisito universal; validar escopo com domínio antes de implementar constraints.
 
 ### Próximo passo
-COM-002.1 — reforço contextual e reteste: distinguir produto, variante comercializável/SKU e anúncio; prever efeito de venda de uma variante sobre seu estoque e sobre outra variante e outro tenant. Se correto, avançar para primeira fatia vertical e decisões de modelagem no NestJS. Nenhuma implementação ou domínio atribuído; evitar prolongar discovery administrativo.
+COM-003 — definir primeira fatia vertical de catálogo: cadastrar item comercializável para organização autenticada, consultar catálogo próprio e rejeitar SKU duplicado dentro da organização. Proposta inicial de modelagem Organization, Product e ProductVariant; sem marketplaces, estoque transacional ou IA nesta primeira fatia. Investigar como estabelecer tenant confiável no servidor (associação autenticada, não confiar em tenantId do corpo). Reteste conceitual de autorização antes de verificar/criar repositório e fundação NestJS. Nenhuma implementação, infraestrutura ou domínio integral atribuído.
