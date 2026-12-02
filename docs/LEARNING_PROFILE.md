@@ -2,7 +2,7 @@
 
 **Atualização:** 02/12/2026 · **Currículo único:** [SHARED_CURRICULUM.md](SHARED_CURRICULUM.md) · **Fonte de verdade das evidências:** [cross-project-competencies.json](data/cross-project-competencies.json)
 
-Este documento é o **perfil pedagógico de conceitos** usado em paralelo por **Connect Lab (Node.js)**, **KM One (C#/.NET)** e **Trevvos Commerce (NestJS/TypeScript)**. Não é currículo profissional nem substitui histórico de entregas. O objetivo é **aprender o fundamento uma vez, consolidar e transferir**, não repetir a mesma aula em três chats.
+Este documento é o **perfil pedagógico de conceitos** usado em paralelo por **Connect Lab (Node.js)**, **KM One (Node.js/TypeScript; migração planejada)** e **Trevvos Commerce (NestJS/TypeScript)**. Não é currículo profissional nem substitui histórico de entregas. O objetivo é **aprender o fundamento uma vez, consolidar e transferir**, não repetir a mesma aula em três chats.
 
 ## Cursos legados absorvidos
 
@@ -20,11 +20,15 @@ Os currículos **AcervoLab Academy**, **Engenharia de Software Avançada · 40 s
 
 A [matriz de 24 competências avançadas](ADVANCED_COMPETENCY_COVERAGE.md) é **obrigatória para aprendizagem e prática** distribuída entre os três projetos, mesmo quando um assunto não seja requisito de produção. Para tópicos sem uso natural, criar exercício técnico isolado e reversível na frente escolhida, sem inventar novo produto e sem prejudicar os usuários reais. O estado de planejamento **não altera níveis de domínio** deste perfil; atualizar apenas após evidência.
 
+## Direção vigente
+
+Consultar [CAREER_STRATEGY.md](CAREER_STRATEGY.md). Não abrir nova trilha .NET; preservar evidências anteriores. Priorizar MVP em produção antes de arquitetura avançada e manter os gates DECA independentes da entrega.
+
 ## Projetos ativos
 | Frente | Função pedagógica | Ponto de retomada conhecido |
 | --- | --- | --- |
 | Connect Lab | Mecanismos de backend e runtime usando Node/TypeScript; laboratório inspirado em necessidades públicas de atendimento digital | [PROGRESS.md](connect-lab/PROGRESS.md): 56 desafios introdutórios em 01/12; gate de runtime pendente. Avanços conversacionais mais recentes exigem conciliação. |
-| KM One | Backend real ASP.NET Core/EF Core/PostgreSQL; identidade, ofertas e segurança HTTP | 4 testes reais de repositório passaram conforme relatório do Codex. DECA HTTP 001–006 trabalhados, HTTP 004 corrigido; **HTTP 007 ainda sem resposta**. |
+| KM One | Backend Node.js mínimo planejado; preservar contratos e evidências do ASP.NET Core/EF Core histórico | Histórico .NET: 4 testes de repositório relatados; HTTP 001–006 trabalhados, 004 corrigido; HTTP 007 sem resposta. Retomada atual: auditoria local e escopo do MVP Node.js; testes antigos não comprovam a nova implementação. |
 | Trevvos Commerce | Produto NestJS/TypeScript; estoque, pedidos, integrações e operação | COM-001 (estoque central) discutido; COM-002 (SKU por tenant) apresentado e pendente. **Não confundir com o antigo laboratório OrderOps.** |
 
 ## Exemplos práticos de não repetição
@@ -32,7 +36,7 @@ A [matriz de 24 competências avançadas](ADVANCED_COMPETENCY_COVERAGE.md) é **
 | Conceito transversal | Onde foi visto | Como ensinar na próxima aplicação |
 | --- | --- | --- |
 | **BOLA / IDOR** | KM One: HTTP 003–006, respostas e correção do 004 | No Commerce, só recordar a regra em uma frase e aplicar teste de isolamento de tenant/pedido. Ainda não há teste HTTP real confirmando o comportamento. |
-| **Concorrência vs. paralelismo** | Connect Lab: Promises, Worker Threads, memória compartilhada, Atomics, pools | No KM One focar Task/ThreadPool/threads .NET e suas diferenças; no Commerce aplicar a overselling e operações atômicas, não refazer definição. |
+| **Concorrência vs. paralelismo** | Connect Lab: Promises, Worker Threads, memória compartilhada, Atomics, pools | No KM One aplicar event loop, workers e I/O do Node.js; no Commerce aplicar a overselling e operações atômicas, não refazer definição. |
 | **HTTP 401/403/404** | KM One, HTTP 002–005 | Aplicar nos testes do próximo endpoint, sem nova sequência de múltipla escolha básica; lembrar que 404 pode ocultar existência por política do endpoint. |
 | **Idempotência** | KM One: SaveIdempotentlyAsync + teste PostgreSQL; discussões anteriores de backend | No Commerce, aplicar reenvio de pedido/pagamento e conflitos, mantendo um único ID de competência. |
 | **Isolamento de testes e Fail Fast** | KM One: PostgreSQL dedicado, ambiente e quatro testes aprovados | Em outro projeto usar um setup equivalente sem repetir a configuração inteira; validar o risco real. |
