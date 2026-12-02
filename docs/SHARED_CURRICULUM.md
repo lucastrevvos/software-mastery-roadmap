@@ -6,6 +6,10 @@
 
 **Somente Connect Lab, KM One e Trevvos Commerce são frentes ativas de engenharia de software.** AcervoLab Academy (312 tópicos), Engenharia de Software Avançada (40 semanas) e Production Engineering Lab/OrderOps ficam como **acervo histórico e referência**, sem novos aplicativos didáticos obrigatórios.
 
+A trilha **Edge AI · Robotics · Physical AI** também foi retirada do roadmap e do site público: não há mais uma quarta especialização ou um novo produto PhysicalOps. Seus registros permanecem no histórico Git.
+
+**Cobertura avançada obrigatória:** [ADVANCED_COMPETENCY_COVERAGE.md](ADVANCED_COMPETENCY_COVERAGE.md) define 24 competências e exemplos de exercícios nos três projetos. Mesmo sem necessidade imediata do produto, serão estudadas e praticadas em experiências isoladas e reversíveis; isso não obriga adoção em produção.
+
 Veja [LEGACY_TRACKS_MIGRATION.md](LEGACY_TRACKS_MIGRATION.md) para a decisão e as lacunas; [data/legacy-curriculum-mapping.json](data/legacy-curriculum-mapping.json) liga os **312 tópicos e 40 semanas** aos três projetos. Ser mapeado **não significa estudado, implementado ou dominado**. Manter o histórico, as notas e evidências intactos.
 
 ## Princípio central
@@ -24,10 +28,14 @@ Veja [LEGACY_TRACKS_MIGRATION.md](LEGACY_TRACKS_MIGRATION.md) para a decisão e 
 | Modelagem, invariantes, identidade de domínio | Connect Lab FSM/invariantes; Commerce COM-001 | SKU por tenant COM-002, agregado estoque, invariantes sob concorrência |
 | Clean Architecture, DDD, SOLID, Patterns | Apresentados em AcervoLab/Connect Lab, sem domínio global comprovado | Decisões reais de separação de camadas, resultados, exceptions e módulos |
 | Segurança de aplicação (além de BOLA) | Autenticação HTTP em estudo no KM One | Threat modeling, rate limit, secrets, autorização por função/tenant |
-| Fluxos e integrações (queues, outbox, eventos) | Conceitos pontuais e laboratórios legados | Introduzir quando houver falha real e necessidade no Commerce ou KM One |
+| Fluxos e integrações (queues, outbox, eventos) | Conceitos pontuais e laboratórios legados | Prática obrigatória no Commerce: falha parcial, outbox/inbox, mensageria, DLQ e saga; protótipo isolado quando não houver uso em produção |
 | Git, versionamento, CI/CD e recuperação | KM One Android: RC 1.0.16 gerada pelo Codex com tags e checksums | Reproduzir operação em serviços backend; autoria independente a validar |
-| Observabilidade, incidentes, performance e cloud | PE/OrderOps planejado; aplicativos reais ainda exigem validação | Usar produtos reais; Azure como direção recente a confirmar por projeto antes de provisionar |
-| IA aplicada, copilotos, segurança/LLMOps | KM One possui Copiloto planejado/relatado; fundamentos específicos não conciliados | Introduzir conforme requisito real e qualidade observável |
+| Observabilidade, incidentes, performance e cloud | PE/OrderOps histórico; produtos reais ainda exigem validação | Exercitar telemetria, incidente, restore, CI/CD e Azure com custo limitado; Kubernetes em ambiente isolado mesmo se não for adotado |
+| IA aplicada, copilotos, segurança/LLMOps | KM One possui Copiloto planejado/relatado; fundamentos específicos não conciliados | Praticar MCP, RAG, segurança de ferramentas e evals com critérios verificáveis; adoção no produto depende da decisão técnica |
+
+## Compromisso de engenharia avançada
+
+Não há mais tópicos avançados descartados simplesmente por não surgirem como requisito. A matriz [ADVANCED_COMPETENCY_COVERAGE.md](ADVANCED_COMPETENCY_COVERAGE.md) exige prática documentada de bancos avançados, DDD/CQRS, sistemas distribuídos, MongoDB/Redis, Kubernetes, Azure/SRE/DevSecOps e MCP/RAG/LLMOps. **Cobertura do currículo é obrigatória; adoção na arquitetura de produção, não.** O ledger de evidências continua sendo a fonte de progresso; toda a matriz inicia como planejamento, não como domínio adquirido.
 
 ## Rotina para os três chats
 
