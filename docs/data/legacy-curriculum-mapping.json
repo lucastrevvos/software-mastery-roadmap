@@ -1,0 +1,2012 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-02",
+  "title": "Rastreabilidade de curriculos legados para as tres frentes ativas",
+  "intent": "Absorver requisitos de aprendizagem sem criar cursos/projetos paralelos; isto nao comprova dominio ou implementacao.",
+  "activeProjects": [
+    "connect-lab",
+    "km-one",
+    "trevvos-commerce"
+  ],
+  "archivedPrograms": [
+    "AcervoLab Academy — Do fundamento à produção",
+    "Engenharia de Software Avançada · 40 semanas"
+  ],
+  "otherReferenceLabs": [
+    "Production Engineering Lab / OrderOps"
+  ],
+  "sourceFiles": [
+    "docs/acervolab/curriculum.json",
+    "docs/engenharia-avancada/data.json"
+  ],
+  "totals": {
+    "acervoSubjects": 25,
+    "acervoTopics": 312,
+    "advancedWeeks": 40
+  },
+  "statusSemantics": {
+    "planejado-no-curriculo-unico": "Conteudo mapeado a um projeto ativo; implementacao, dominio e retencao NAO confirmados",
+    "condicional-sem-demanda-atual": "Referencia opcional; nao exige laboratorio/stack separado",
+    "condicional-conforme-requisito": "Abordar caso apareca problema real; nao introduzir tecnologia artificialmente"
+  },
+  "policy": [
+    "Preservar curriculos, progresso, desafios e teoria originais para consulta.",
+    "Unico ID de competencia/evidencias no docs/data/cross-project-competencies.json; atualizacoes por evidencia, nao por planejamento.",
+    "Nenhum outro produto deve ser criado apenas para cobrir conteudo legado.",
+    "Aprendizagem principal em Connect Lab, KM One ou Trevvos Commerce; tecnologias diferentes ensinam somente suas diferencas.",
+    "Aplicar Azure como nuvem prioritária nos produtos reais, salvo decisao especifica posterior; sem provisionar recursos nesta migracao.",
+    "ML/Python profundo, Oracle PL/SQL, extracao de microservicos e Kubernetes nao viram pre-requisitos automaticos."
+  ],
+  "acervoLab": {
+    "disciplines": [
+      {
+        "id": "ACV-101",
+        "title": "Engenharia de requisitos e produto",
+        "originalSemester": "S1",
+        "primaryProject": "km-one",
+        "alsoApplies": [
+          "trevvos-commerce"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico",
+        "topics": [
+          {
+            "id": "ACV-101-T01",
+            "title": "Problema e atores"
+          },
+          {
+            "id": "ACV-101-T02",
+            "title": "Requisitos funcionais e não funcionais"
+          },
+          {
+            "id": "ACV-101-T03",
+            "title": "Casos de uso e histórias de usuário"
+          },
+          {
+            "id": "ACV-101-T04",
+            "title": "Regras e invariantes de negócio"
+          },
+          {
+            "id": "ACV-101-T05",
+            "title": "Critérios de aceitação e Gherkin"
+          },
+          {
+            "id": "ACV-101-T06",
+            "title": "Estados de equipamento e empréstimo"
+          },
+          {
+            "id": "ACV-101-T07",
+            "title": "Modelagem UML e fluxos"
+          },
+          {
+            "id": "ACV-101-T08",
+            "title": "Riscos, hipóteses e escopo"
+          },
+          {
+            "id": "ACV-101-T09",
+            "title": "Registro de decisões (ADR)"
+          }
+        ]
+      },
+      {
+        "id": "ACV-102",
+        "title": "Lógica, C# e fundamentos de programação",
+        "originalSemester": "S1",
+        "primaryProject": "connect-lab",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico",
+        "topics": [
+          {
+            "id": "ACV-102-T01",
+            "title": "Compilação e execução"
+          },
+          {
+            "id": "ACV-102-T02",
+            "title": "Variáveis, tipos e literais"
+          },
+          {
+            "id": "ACV-102-T03",
+            "title": "Operadores e expressões"
+          },
+          {
+            "id": "ACV-102-T04",
+            "title": "Condições e decisões"
+          },
+          {
+            "id": "ACV-102-T05",
+            "title": "Laços e iteração"
+          },
+          {
+            "id": "ACV-102-T06",
+            "title": "Métodos, parâmetros e retorno"
+          },
+          {
+            "id": "ACV-102-T07",
+            "title": "Escopo e passagem de argumentos"
+          },
+          {
+            "id": "ACV-102-T08",
+            "title": "Nullability e tipos opcionais"
+          },
+          {
+            "id": "ACV-102-T09",
+            "title": "Exceções e fluxo de erro"
+          },
+          {
+            "id": "ACV-102-T10",
+            "title": "Entrada e saída de Console"
+          },
+          {
+            "id": "ACV-102-T11",
+            "title": "Debugging e breakpoints"
+          }
+        ]
+      },
+      {
+        "id": "ACV-103",
+        "title": "Fundamentos de sistemas e runtime .NET",
+        "originalSemester": "S1",
+        "primaryProject": "km-one",
+        "alsoApplies": [],
+        "curriculumStatus": "planejado-no-curriculo-unico",
+        "topics": [
+          {
+            "id": "ACV-103-T01",
+            "title": "CPU, memória e instruções"
+          },
+          {
+            "id": "ACV-103-T02",
+            "title": "Processos e threads"
+          },
+          {
+            "id": "ACV-103-T03",
+            "title": "Compilador, IL e JIT"
+          },
+          {
+            "id": "ACV-103-T04",
+            "title": "CLR, assemblies e metadados"
+          },
+          {
+            "id": "ACV-103-T05",
+            "title": "Value types e reference types"
+          },
+          {
+            "id": "ACV-103-T06",
+            "title": "Stack e heap como modelos de memória"
+          },
+          {
+            "id": "ACV-103-T07",
+            "title": "Garbage collector e alocação"
+          },
+          {
+            "id": "ACV-103-T08",
+            "title": "Referências, aliasing e cópia"
+          },
+          {
+            "id": "ACV-103-T09",
+            "title": "Generics e collections"
+          },
+          {
+            "id": "ACV-103-T10",
+            "title": "Imutabilidade e records"
+          },
+          {
+            "id": "ACV-103-T11",
+            "title": "Arquivos, streams e I/O"
+          },
+          {
+            "id": "ACV-103-T12",
+            "title": "Sistema operacional e terminal"
+          }
+        ]
+      },
+      {
+        "id": "ACV-104",
+        "title": "Algoritmos, estruturas e Git",
+        "originalSemester": "S1",
+        "primaryProject": "connect-lab",
+        "alsoApplies": [],
+        "curriculumStatus": "planejado-no-curriculo-unico",
+        "topics": [
+          {
+            "id": "ACV-104-T01",
+            "title": "Big O e análise assintótica"
+          },
+          {
+            "id": "ACV-104-T02",
+            "title": "Arrays e List<T>"
+          },
+          {
+            "id": "ACV-104-T03",
+            "title": "Dictionary e hashing"
+          },
+          {
+            "id": "ACV-104-T04",
+            "title": "HashSet e unicidade"
+          },
+          {
+            "id": "ACV-104-T05",
+            "title": "Queue, Stack e fila de reservas"
+          },
+          {
+            "id": "ACV-104-T06",
+            "title": "Linked list e árvores"
+          },
+          {
+            "id": "ACV-104-T07",
+            "title": "Árvores de busca e heap"
+          },
+          {
+            "id": "ACV-104-T08",
+            "title": "Busca linear e binária"
+          },
+          {
+            "id": "ACV-104-T09",
+            "title": "Bubble, Merge e Quick Sort"
+          },
+          {
+            "id": "ACV-104-T10",
+            "title": "Recursão e casos-base"
+          },
+          {
+            "id": "ACV-104-T11",
+            "title": "Invariantes de algoritmo"
+          },
+          {
+            "id": "ACV-104-T12",
+            "title": "Git add commit diff log"
+          },
+          {
+            "id": "ACV-104-T13",
+            "title": "Branches, merge e conflitos"
+          },
+          {
+            "id": "ACV-104-T14",
+            "title": "Rebase e cherry-pick"
+          }
+        ]
+      },
+      {
+        "id": "ACV-201",
+        "title": "POO e modelagem do domínio",
+        "originalSemester": "S2",
+        "primaryProject": "km-one",
+        "alsoApplies": [
+          "trevvos-commerce"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico",
+        "topics": [
+          {
+            "id": "ACV-201-T01",
+            "title": "Objetos e identidade"
+          },
+          {
+            "id": "ACV-201-T02",
+            "title": "Classes e construtores"
+          },
+          {
+            "id": "ACV-201-T03",
+            "title": "Encapsulamento e invariantes"
+          },
+          {
+            "id": "ACV-201-T04",
+            "title": "Abstração e contratos"
+          },
+          {
+            "id": "ACV-201-T05",
+            "title": "Interfaces e implementações"
+          },
+          {
+            "id": "ACV-201-T06",
+            "title": "Polimorfismo"
+          },
+          {
+            "id": "ACV-201-T07",
+            "title": "Herança versus composição"
+          },
+          {
+            "id": "ACV-201-T08",
+            "title": "Agregação e associação"
+          },
+          {
+            "id": "ACV-201-T09",
+            "title": "Entidades e objetos de valor"
+          },
+          {
+            "id": "ACV-201-T10",
+            "title": "Enums e máquinas de estados"
+          },
+          {
+            "id": "ACV-201-T11",
+            "title": "Modelagem de erros de domínio"
+          }
+        ]
+      },
+      {
+        "id": "ACV-202",
+        "title": "Princípios de design e SOLID",
+        "originalSemester": "S2",
+        "primaryProject": "connect-lab",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico",
+        "topics": [
+          {
+            "id": "ACV-202-T01",
+            "title": "Coesão e acoplamento"
+          },
+          {
+            "id": "ACV-202-T02",
+            "title": "SRP: razões para mudar"
+          },
+          {
+            "id": "ACV-202-T03",
+            "title": "OCP: extensão e pontos de variação"
+          },
+          {
+            "id": "ACV-202-T04",
+            "title": "LSP: substituição válida"
+          },
+          {
+            "id": "ACV-202-T05",
+            "title": "ISP: interfaces específicas"
+          },
+          {
+            "id": "ACV-202-T06",
+            "title": "DIP: dependência de abstrações"
+          },
+          {
+            "id": "ACV-202-T07",
+            "title": "Injeção de dependência versus DIP"
+          },
+          {
+            "id": "ACV-202-T08",
+            "title": "Composição e acoplamento temporal"
+          },
+          {
+            "id": "ACV-202-T09",
+            "title": "Tell, Don't Ask e encapsulamento"
+          },
+          {
+            "id": "ACV-202-T10",
+            "title": "Evitar abstrações prematuras"
+          }
+        ]
+      },
+      {
+        "id": "ACV-203",
+        "title": "Design Patterns e refatoração",
+        "originalSemester": "S2",
+        "primaryProject": "connect-lab",
+        "alsoApplies": [
+          "trevvos-commerce"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico",
+        "topics": [
+          {
+            "id": "ACV-203-T01",
+            "title": "Categorias GoF: criacionais, estruturais, comportamentais"
+          },
+          {
+            "id": "ACV-203-T02",
+            "title": "Strategy e políticas intercambiáveis"
+          },
+          {
+            "id": "ACV-203-T03",
+            "title": "State para ciclo de empréstimo"
+          },
+          {
+            "id": "ACV-203-T04",
+            "title": "Factory Method e construção"
+          },
+          {
+            "id": "ACV-203-T05",
+            "title": "Builder e configuração"
+          },
+          {
+            "id": "ACV-203-T06",
+            "title": "Adapter e integração legada"
+          },
+          {
+            "id": "ACV-203-T07",
+            "title": "Facade e subsistemas"
+          },
+          {
+            "id": "ACV-203-T08",
+            "title": "Decorator e funcionalidades transversais"
+          },
+          {
+            "id": "ACV-203-T09",
+            "title": "Observer e eventos"
+          },
+          {
+            "id": "ACV-203-T10",
+            "title": "Command e ações"
+          },
+          {
+            "id": "ACV-203-T11",
+            "title": "Composite e estruturas hierárquicas"
+          },
+          {
+            "id": "ACV-203-T12",
+            "title": "Singleton e riscos de estado global"
+          },
+          {
+            "id": "ACV-203-T13",
+            "title": "Padrões versus antipadrões"
+          },
+          {
+            "id": "ACV-203-T14",
+            "title": "Code smells e técnicas de refatoração"
+          }
+        ]
+      },
+      {
+        "id": "ACV-204",
+        "title": "Testes, depuração e engenharia do código",
+        "originalSemester": "S2",
+        "primaryProject": "connect-lab",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico",
+        "topics": [
+          {
+            "id": "ACV-204-T01",
+            "title": "Testes unitários e AAA"
+          },
+          {
+            "id": "ACV-204-T02",
+            "title": "xUnit e assertions"
+          },
+          {
+            "id": "ACV-204-T03",
+            "title": "TDD Red-Green-Refactor"
+          },
+          {
+            "id": "ACV-204-T04",
+            "title": "Test doubles: stub fake mock"
+          },
+          {
+            "id": "ACV-204-T05",
+            "title": "Testes baseados em propriedades"
+          },
+          {
+            "id": "ACV-204-T06",
+            "title": "Partições e valores de fronteira"
+          },
+          {
+            "id": "ACV-204-T07",
+            "title": "Testes de integração"
+          },
+          {
+            "id": "ACV-204-T08",
+            "title": "Testes de contrato"
+          },
+          {
+            "id": "ACV-204-T09",
+            "title": "Cobertura versus qualidade"
+          },
+          {
+            "id": "ACV-204-T10",
+            "title": "Analisadores e formatação"
+          },
+          {
+            "id": "ACV-204-T11",
+            "title": "GitHub PR e code review"
+          },
+          {
+            "id": "ACV-204-T12",
+            "title": "Logs e diagnóstico"
+          },
+          {
+            "id": "ACV-204-T13",
+            "title": "Benchmark inicial"
+          }
+        ]
+      },
+      {
+        "id": "ACV-301",
+        "title": "Bancos de dados e persistência",
+        "originalSemester": "S3",
+        "primaryProject": "km-one",
+        "alsoApplies": [
+          "trevvos-commerce"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico",
+        "topics": [
+          {
+            "id": "ACV-301-T01",
+            "title": "Modelo relacional"
+          },
+          {
+            "id": "ACV-301-T02",
+            "title": "Chaves e relacionamentos"
+          },
+          {
+            "id": "ACV-301-T03",
+            "title": "Normalização e desnormalização"
+          },
+          {
+            "id": "ACV-301-T04",
+            "title": "SQL DDL DML DQL DCL TCL"
+          },
+          {
+            "id": "ACV-301-T05",
+            "title": "JOIN, GROUP BY e subconsultas"
+          },
+          {
+            "id": "ACV-301-T06",
+            "title": "Índices e EXPLAIN"
+          },
+          {
+            "id": "ACV-301-T07",
+            "title": "Transações e ACID"
+          },
+          {
+            "id": "ACV-301-T08",
+            "title": "Isolamento, locks e MVCC"
+          },
+          {
+            "id": "ACV-301-T09",
+            "title": "Constraints e integridade"
+          },
+          {
+            "id": "ACV-301-T10",
+            "title": "PostgreSQL"
+          },
+          {
+            "id": "ACV-301-T11",
+            "title": "ADO.NET, EF Core e migrations"
+          },
+          {
+            "id": "ACV-301-T12",
+            "title": "Repository: quando ajuda e quando não"
+          },
+          {
+            "id": "ACV-301-T13",
+            "title": "Paginação e consultas eficientes"
+          }
+        ]
+      },
+      {
+        "id": "ACV-302",
+        "title": "ASP.NET Core, HTTP e APIs",
+        "originalSemester": "S3",
+        "primaryProject": "km-one",
+        "alsoApplies": [],
+        "curriculumStatus": "planejado-no-curriculo-unico",
+        "topics": [
+          {
+            "id": "ACV-302-T01",
+            "title": "Modelo cliente-servidor"
+          },
+          {
+            "id": "ACV-302-T02",
+            "title": "TCP/IP, DNS e TLS"
+          },
+          {
+            "id": "ACV-302-T03",
+            "title": "HTTP métodos, status e headers"
+          },
+          {
+            "id": "ACV-302-T04",
+            "title": "REST e recursos"
+          },
+          {
+            "id": "ACV-302-T05",
+            "title": "Minimal APIs e Controllers"
+          },
+          {
+            "id": "ACV-302-T06",
+            "title": "Serialização e JSON"
+          },
+          {
+            "id": "ACV-302-T07",
+            "title": "DTOs e mapeamento"
+          },
+          {
+            "id": "ACV-302-T08",
+            "title": "Validação e erros Problem Details"
+          },
+          {
+            "id": "ACV-302-T09",
+            "title": "OpenAPI e versionamento"
+          },
+          {
+            "id": "ACV-302-T10",
+            "title": "Idempotência de comandos"
+          },
+          {
+            "id": "ACV-302-T11",
+            "title": "Paginação, filtros e ordenação"
+          },
+          {
+            "id": "ACV-302-T12",
+            "title": "Testes de API"
+          },
+          {
+            "id": "ACV-302-T13",
+            "title": "Compatibilidade retroativa"
+          }
+        ]
+      },
+      {
+        "id": "ACV-303",
+        "title": "Interface web e experiência de uso",
+        "originalSemester": "S3",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico",
+        "topics": [
+          {
+            "id": "ACV-303-T01",
+            "title": "HTML semântico"
+          },
+          {
+            "id": "ACV-303-T02",
+            "title": "CSS e layout responsivo"
+          },
+          {
+            "id": "ACV-303-T03",
+            "title": "JavaScript e TypeScript essenciais"
+          },
+          {
+            "id": "ACV-303-T04",
+            "title": "Formulários e validação"
+          },
+          {
+            "id": "ACV-303-T05",
+            "title": "Fetch e estado assíncrono"
+          },
+          {
+            "id": "ACV-303-T06",
+            "title": "Renderização e performance"
+          },
+          {
+            "id": "ACV-303-T07",
+            "title": "Acessibilidade WCAG e teclado"
+          },
+          {
+            "id": "ACV-303-T08",
+            "title": "Feedback de erro e estados de loading"
+          },
+          {
+            "id": "ACV-303-T09",
+            "title": "Testes de interface"
+          },
+          {
+            "id": "ACV-303-T10",
+            "title": "Design centrado no usuário"
+          }
+        ]
+      },
+      {
+        "id": "ACV-304",
+        "title": "Segurança, identidade e privacidade",
+        "originalSemester": "S3",
+        "primaryProject": "km-one",
+        "alsoApplies": [
+          "trevvos-commerce"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico",
+        "topics": [
+          {
+            "id": "ACV-304-T01",
+            "title": "Ameaças e modelo de confiança"
+          },
+          {
+            "id": "ACV-304-T02",
+            "title": "Autenticação versus autorização"
+          },
+          {
+            "id": "ACV-304-T03",
+            "title": "Sessões, cookies e JWT"
+          },
+          {
+            "id": "ACV-304-T04",
+            "title": "OAuth 2.0 e OpenID Connect"
+          },
+          {
+            "id": "ACV-304-T05",
+            "title": "RBAC e regras por recurso"
+          },
+          {
+            "id": "ACV-304-T06",
+            "title": "Princípio do menor privilégio"
+          },
+          {
+            "id": "ACV-304-T07",
+            "title": "OWASP Top 10"
+          },
+          {
+            "id": "ACV-304-T08",
+            "title": "SQL injection, XSS e CSRF"
+          },
+          {
+            "id": "ACV-304-T09",
+            "title": "Hash de senhas e segredos"
+          },
+          {
+            "id": "ACV-304-T10",
+            "title": "Criptografia em trânsito e repouso"
+          },
+          {
+            "id": "ACV-304-T11",
+            "title": "LGPD e minimização de dados"
+          },
+          {
+            "id": "ACV-304-T12",
+            "title": "Auditoria e trilhas de acesso"
+          },
+          {
+            "id": "ACV-304-T13",
+            "title": "Testes de segurança"
+          }
+        ]
+      },
+      {
+        "id": "ACV-401",
+        "title": "Linux, redes, containers e cloud",
+        "originalSemester": "S4",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico",
+        "topics": [
+          {
+            "id": "ACV-401-T01",
+            "title": "Shell, arquivos, permissões e processos"
+          },
+          {
+            "id": "ACV-401-T02",
+            "title": "Sockets, portas e redes"
+          },
+          {
+            "id": "ACV-401-T03",
+            "title": "DNS, reverse proxy e TLS"
+          },
+          {
+            "id": "ACV-401-T04",
+            "title": "Ambientes e configuração"
+          },
+          {
+            "id": "ACV-401-T05",
+            "title": "Dockerfile e imagens"
+          },
+          {
+            "id": "ACV-401-T06",
+            "title": "Docker Compose e redes"
+          },
+          {
+            "id": "ACV-401-T07",
+            "title": "Volumes, persistência e backup"
+          },
+          {
+            "id": "ACV-401-T08",
+            "title": "Cloud IaaS PaaS SaaS"
+          },
+          {
+            "id": "ACV-401-T09",
+            "title": "Identidade e segredos de cloud"
+          },
+          {
+            "id": "ACV-401-T10",
+            "title": "Storage e bancos gerenciados"
+          },
+          {
+            "id": "ACV-401-T11",
+            "title": "Infraestrutura como código"
+          },
+          {
+            "id": "ACV-401-T12",
+            "title": "Custos, limites e regiões"
+          }
+        ]
+      },
+      {
+        "id": "ACV-402",
+        "title": "DevOps, confiabilidade e observabilidade",
+        "originalSemester": "S4",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico",
+        "topics": [
+          {
+            "id": "ACV-402-T01",
+            "title": "CI e pipelines"
+          },
+          {
+            "id": "ACV-402-T02",
+            "title": "CD, deploy e rollback"
+          },
+          {
+            "id": "ACV-402-T03",
+            "title": "GitHub Actions"
+          },
+          {
+            "id": "ACV-402-T04",
+            "title": "Testes automatizados em pipeline"
+          },
+          {
+            "id": "ACV-402-T05",
+            "title": "Qualidade e segurança de dependências"
+          },
+          {
+            "id": "ACV-402-T06",
+            "title": "Logs estruturados"
+          },
+          {
+            "id": "ACV-402-T07",
+            "title": "Métricas e tracing"
+          },
+          {
+            "id": "ACV-402-T08",
+            "title": "OpenTelemetry"
+          },
+          {
+            "id": "ACV-402-T09",
+            "title": "SLO, SLA e indicadores"
+          },
+          {
+            "id": "ACV-402-T10",
+            "title": "Health checks e alertas"
+          },
+          {
+            "id": "ACV-402-T11",
+            "title": "Feature flags"
+          },
+          {
+            "id": "ACV-402-T12",
+            "title": "Incidentes e postmortems"
+          },
+          {
+            "id": "ACV-402-T13",
+            "title": "FinOps básico"
+          }
+        ]
+      },
+      {
+        "id": "ACV-403",
+        "title": "Concorrência, assíncrono e desempenho",
+        "originalSemester": "S4",
+        "primaryProject": "connect-lab",
+        "alsoApplies": [
+          "km-one",
+          "trevvos-commerce"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico",
+        "topics": [
+          {
+            "id": "ACV-403-T01",
+            "title": "Tasks e async/await"
+          },
+          {
+            "id": "ACV-403-T02",
+            "title": "CancellationToken"
+          },
+          {
+            "id": "ACV-403-T03",
+            "title": "Threads e sincronização"
+          },
+          {
+            "id": "ACV-403-T04",
+            "title": "Race conditions e TOCTOU"
+          },
+          {
+            "id": "ACV-403-T05",
+            "title": "Locks, isolamento e concorrência otimista"
+          },
+          {
+            "id": "ACV-403-T06",
+            "title": "Deadlocks"
+          },
+          {
+            "id": "ACV-403-T07",
+            "title": "Idempotência e deduplicação"
+          },
+          {
+            "id": "ACV-403-T08",
+            "title": "Retry, backoff e timeout"
+          },
+          {
+            "id": "ACV-403-T09",
+            "title": "Cache e invalidação"
+          },
+          {
+            "id": "ACV-403-T10",
+            "title": "Profiling e benchmarks"
+          },
+          {
+            "id": "ACV-403-T11",
+            "title": "Testes de carga e stress"
+          },
+          {
+            "id": "ACV-403-T12",
+            "title": "Pool de conexões"
+          },
+          {
+            "id": "ACV-403-T13",
+            "title": "Diagnóstico de gargalos"
+          }
+        ]
+      },
+      {
+        "id": "ACV-404",
+        "title": "Arquitetura evolutiva, DDD e monólito modular",
+        "originalSemester": "S4",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico",
+        "topics": [
+          {
+            "id": "ACV-404-T01",
+            "title": "Arquitetura em camadas"
+          },
+          {
+            "id": "ACV-404-T02",
+            "title": "Clean Architecture e Hexagonal"
+          },
+          {
+            "id": "ACV-404-T03",
+            "title": "DDD estratégico: contextos delimitados"
+          },
+          {
+            "id": "ACV-404-T04",
+            "title": "DDD tático: agregados e value objects"
+          },
+          {
+            "id": "ACV-404-T05",
+            "title": "Application services e domínio"
+          },
+          {
+            "id": "ACV-404-T06",
+            "title": "Dependency rule"
+          },
+          {
+            "id": "ACV-404-T07",
+            "title": "Arquitetura modular"
+          },
+          {
+            "id": "ACV-404-T08",
+            "title": "CQRS: custo e benefício"
+          },
+          {
+            "id": "ACV-404-T09",
+            "title": "Eventos de domínio"
+          },
+          {
+            "id": "ACV-404-T10",
+            "title": "Diagramas C4"
+          },
+          {
+            "id": "ACV-404-T11",
+            "title": "ADRs e trade-offs"
+          },
+          {
+            "id": "ACV-404-T12",
+            "title": "Arquitetura evolutiva e fitness functions"
+          },
+          {
+            "id": "ACV-404-T13",
+            "title": "Testes arquiteturais"
+          }
+        ]
+      },
+      {
+        "id": "ACV-501",
+        "title": "Eventos e sistemas distribuídos",
+        "originalSemester": "S5",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [],
+        "curriculumStatus": "planejado-no-curriculo-unico",
+        "topics": [
+          {
+            "id": "ACV-501-T01",
+            "title": "Latência e falhas parciais"
+          },
+          {
+            "id": "ACV-501-T02",
+            "title": "Mensageria e pub/sub"
+          },
+          {
+            "id": "ACV-501-T03",
+            "title": "RabbitMQ e Kafka: diferenças"
+          },
+          {
+            "id": "ACV-501-T04",
+            "title": "Entrega ao menos uma vez"
+          },
+          {
+            "id": "ACV-501-T05",
+            "title": "Ordenação e duplicidade"
+          },
+          {
+            "id": "ACV-501-T06",
+            "title": "Transactional Outbox e Inbox"
+          },
+          {
+            "id": "ACV-501-T07",
+            "title": "Consistência eventual"
+          },
+          {
+            "id": "ACV-501-T08",
+            "title": "Saga e compensações"
+          },
+          {
+            "id": "ACV-501-T09",
+            "title": "Circuit breaker e bulkhead"
+          },
+          {
+            "id": "ACV-501-T10",
+            "title": "Observabilidade distribuída"
+          },
+          {
+            "id": "ACV-501-T11",
+            "title": "Contratos e evolução de eventos"
+          },
+          {
+            "id": "ACV-501-T12",
+            "title": "CAP e trade-offs"
+          },
+          {
+            "id": "ACV-501-T13",
+            "title": "Quando manter monólito"
+          }
+        ]
+      },
+      {
+        "id": "ACV-502",
+        "title": "Matemática, estatística e fundamentos de ML",
+        "originalSemester": "S5",
+        "primaryProject": "connect-lab",
+        "alsoApplies": [
+          "trevvos-commerce"
+        ],
+        "curriculumStatus": "condicional-sem-demanda-atual",
+        "topics": [
+          {
+            "id": "ACV-502-T01",
+            "title": "Álgebra linear e vetores"
+          },
+          {
+            "id": "ACV-502-T02",
+            "title": "Matrizes e produtos"
+          },
+          {
+            "id": "ACV-502-T03",
+            "title": "Probabilidade condicional"
+          },
+          {
+            "id": "ACV-502-T04",
+            "title": "Distribuições e amostragem"
+          },
+          {
+            "id": "ACV-502-T05",
+            "title": "Estatística descritiva"
+          },
+          {
+            "id": "ACV-502-T06",
+            "title": "Inferência e intervalos"
+          },
+          {
+            "id": "ACV-502-T07",
+            "title": "Funções, derivadas e gradientes"
+          },
+          {
+            "id": "ACV-502-T08",
+            "title": "Otimização e função de perda"
+          },
+          {
+            "id": "ACV-502-T09",
+            "title": "Dados de treino, validação e teste"
+          },
+          {
+            "id": "ACV-502-T10",
+            "title": "Overfitting e regularização"
+          },
+          {
+            "id": "ACV-502-T11",
+            "title": "Métricas precisão recall F1 AUC"
+          },
+          {
+            "id": "ACV-502-T12",
+            "title": "Vieses e causalidade"
+          },
+          {
+            "id": "ACV-502-T13",
+            "title": "Aprendizado supervisionado e não supervisionado"
+          }
+        ]
+      },
+      {
+        "id": "ACV-503",
+        "title": "Python, engenharia de dados e ML aplicado",
+        "originalSemester": "S5",
+        "primaryProject": "connect-lab",
+        "alsoApplies": [
+          "trevvos-commerce"
+        ],
+        "curriculumStatus": "condicional-sem-demanda-atual",
+        "topics": [
+          {
+            "id": "ACV-503-T01",
+            "title": "Python científico"
+          },
+          {
+            "id": "ACV-503-T02",
+            "title": "NumPy e pandas"
+          },
+          {
+            "id": "ACV-503-T03",
+            "title": "Exploração e limpeza de dados"
+          },
+          {
+            "id": "ACV-503-T04",
+            "title": "Feature engineering"
+          },
+          {
+            "id": "ACV-503-T05",
+            "title": "Data leakage"
+          },
+          {
+            "id": "ACV-503-T06",
+            "title": "scikit-learn e pipelines"
+          },
+          {
+            "id": "ACV-503-T07",
+            "title": "Classificação e regressão"
+          },
+          {
+            "id": "ACV-503-T08",
+            "title": "Modelos de árvores e ensembles"
+          },
+          {
+            "id": "ACV-503-T09",
+            "title": "Clustering e anomalias"
+          },
+          {
+            "id": "ACV-503-T10",
+            "title": "Versionamento de dados/modelos"
+          },
+          {
+            "id": "ACV-503-T11",
+            "title": "Experimentos e reprodutibilidade"
+          },
+          {
+            "id": "ACV-503-T12",
+            "title": "Serviço de inferência"
+          },
+          {
+            "id": "ACV-503-T13",
+            "title": "Drift de dados e monitoramento"
+          }
+        ]
+      },
+      {
+        "id": "ACV-504",
+        "title": "Fundamentos de LLM, embeddings e RAG",
+        "originalSemester": "S5",
+        "primaryProject": "connect-lab",
+        "alsoApplies": [
+          "km-one",
+          "trevvos-commerce"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico",
+        "topics": [
+          {
+            "id": "ACV-504-T01",
+            "title": "Redes neurais e atenção: visão intuitiva"
+          },
+          {
+            "id": "ACV-504-T02",
+            "title": "Transformers e tokens"
+          },
+          {
+            "id": "ACV-504-T03",
+            "title": "Context window e custo por token"
+          },
+          {
+            "id": "ACV-504-T04",
+            "title": "Embeddings e semelhança vetorial"
+          },
+          {
+            "id": "ACV-504-T05",
+            "title": "Prompt design e saída estruturada"
+          },
+          {
+            "id": "ACV-504-T06",
+            "title": "Tool calling e limites de confiança"
+          },
+          {
+            "id": "ACV-504-T07",
+            "title": "Busca textual e vetorial"
+          },
+          {
+            "id": "ACV-504-T08",
+            "title": "Chunking e ingestão"
+          },
+          {
+            "id": "ACV-504-T09",
+            "title": "RAG, reranking e filtros"
+          },
+          {
+            "id": "ACV-504-T10",
+            "title": "Grounding e citações de fonte"
+          },
+          {
+            "id": "ACV-504-T11",
+            "title": "Alucinações e erros de recuperação"
+          },
+          {
+            "id": "ACV-504-T12",
+            "title": "Avaliação de busca e resposta"
+          },
+          {
+            "id": "ACV-504-T13",
+            "title": "Cache e custos de inferência"
+          }
+        ]
+      },
+      {
+        "id": "ACV-601",
+        "title": "Agentes, ferramentas e automação inteligente",
+        "originalSemester": "S6",
+        "primaryProject": "connect-lab",
+        "alsoApplies": [
+          "trevvos-commerce"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico",
+        "topics": [
+          {
+            "id": "ACV-601-T01",
+            "title": "Workflows determinísticos versus agentes"
+          },
+          {
+            "id": "ACV-601-T02",
+            "title": "Planejamento e orquestração"
+          },
+          {
+            "id": "ACV-601-T03",
+            "title": "Estado e memória de sessão"
+          },
+          {
+            "id": "ACV-601-T04",
+            "title": "Tools com contratos tipados"
+          },
+          {
+            "id": "ACV-601-T05",
+            "title": "MCP e integrações externas"
+          },
+          {
+            "id": "ACV-601-T06",
+            "title": "Limites de permissão e identidade"
+          },
+          {
+            "id": "ACV-601-T07",
+            "title": "Human-in-the-loop"
+          },
+          {
+            "id": "ACV-601-T08",
+            "title": "Reexecução, retries e idempotência"
+          },
+          {
+            "id": "ACV-601-T09",
+            "title": "Multiagentes: quando evitar"
+          },
+          {
+            "id": "ACV-601-T10",
+            "title": "Isolamento de ferramentas"
+          },
+          {
+            "id": "ACV-601-T11",
+            "title": "Avaliação de trajetórias"
+          },
+          {
+            "id": "ACV-601-T12",
+            "title": "Falha segura e desambiguação"
+          }
+        ]
+      },
+      {
+        "id": "ACV-602",
+        "title": "LLMOps, avaliação e qualidade de IA",
+        "originalSemester": "S6",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico",
+        "topics": [
+          {
+            "id": "ACV-602-T01",
+            "title": "Conjuntos de avaliação e golden datasets"
+          },
+          {
+            "id": "ACV-602-T02",
+            "title": "Métricas determinísticas e julgamento por modelo"
+          },
+          {
+            "id": "ACV-602-T03",
+            "title": "Avaliação offline e online"
+          },
+          {
+            "id": "ACV-602-T04",
+            "title": "Testes de prompt e regressão"
+          },
+          {
+            "id": "ACV-602-T05",
+            "title": "Qualidade de RAG e relevância"
+          },
+          {
+            "id": "ACV-602-T06",
+            "title": "Observabilidade de token, latência e custo"
+          },
+          {
+            "id": "ACV-602-T07",
+            "title": "Tracing de agentes"
+          },
+          {
+            "id": "ACV-602-T08",
+            "title": "Experimentos A/B"
+          },
+          {
+            "id": "ACV-602-T09",
+            "title": "Versões de modelo e prompts"
+          },
+          {
+            "id": "ACV-602-T10",
+            "title": "Fallback e degradação graciosa"
+          },
+          {
+            "id": "ACV-602-T11",
+            "title": "SLIs e SLOs para IA"
+          },
+          {
+            "id": "ACV-602-T12",
+            "title": "Monitoramento de qualidade"
+          },
+          {
+            "id": "ACV-602-T13",
+            "title": "Revisão humana e erros conhecidos"
+          }
+        ]
+      },
+      {
+        "id": "ACV-603",
+        "title": "Segurança e governança de sistemas de IA",
+        "originalSemester": "S6",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico",
+        "topics": [
+          {
+            "id": "ACV-603-T01",
+            "title": "Prompt injection e jailbreak"
+          },
+          {
+            "id": "ACV-603-T02",
+            "title": "Isolamento de instruções e dados"
+          },
+          {
+            "id": "ACV-603-T03",
+            "title": "Exfiltração via tools"
+          },
+          {
+            "id": "ACV-603-T04",
+            "title": "Validação de saída e schema"
+          },
+          {
+            "id": "ACV-603-T05",
+            "title": "Moderação e abuso"
+          },
+          {
+            "id": "ACV-603-T06",
+            "title": "Dados pessoais e minimização"
+          },
+          {
+            "id": "ACV-603-T07",
+            "title": "Retenção e consentimento"
+          },
+          {
+            "id": "ACV-603-T08",
+            "title": "Direitos de acesso e segregação"
+          },
+          {
+            "id": "ACV-603-T09",
+            "title": "Viés e fairness"
+          },
+          {
+            "id": "ACV-603-T10",
+            "title": "Avaliação de risco e ameaça"
+          },
+          {
+            "id": "ACV-603-T11",
+            "title": "Auditabilidade e explicabilidade"
+          },
+          {
+            "id": "ACV-603-T12",
+            "title": "Políticas de uso e revisão humana"
+          },
+          {
+            "id": "ACV-603-T13",
+            "title": "Governança de provedores"
+          }
+        ]
+      },
+      {
+        "id": "ACV-604",
+        "title": "Engenharia de IA em produção com .NET",
+        "originalSemester": "S6",
+        "primaryProject": "km-one",
+        "alsoApplies": [],
+        "curriculumStatus": "planejado-no-curriculo-unico",
+        "topics": [
+          {
+            "id": "ACV-604-T01",
+            "title": "Camada de IA como módulo de aplicação"
+          },
+          {
+            "id": "ACV-604-T02",
+            "title": "Abstração de provedores de LLM"
+          },
+          {
+            "id": "ACV-604-T03",
+            "title": "HTTP clients e resiliência em .NET"
+          },
+          {
+            "id": "ACV-604-T04",
+            "title": "Structured output e validação"
+          },
+          {
+            "id": "ACV-604-T05",
+            "title": "Integração Python/.NET quando útil"
+          },
+          {
+            "id": "ACV-604-T06",
+            "title": "Filas de inferência e processamento assíncrono"
+          },
+          {
+            "id": "ACV-604-T07",
+            "title": "Hospedagem e endpoints de modelos"
+          },
+          {
+            "id": "ACV-604-T08",
+            "title": "Modelos locais e remotos: trade-offs"
+          },
+          {
+            "id": "ACV-604-T09",
+            "title": "Latency budgets"
+          },
+          {
+            "id": "ACV-604-T10",
+            "title": "Cache, batching e rate limits"
+          },
+          {
+            "id": "ACV-604-T11",
+            "title": "Segredos e governança de API keys"
+          },
+          {
+            "id": "ACV-604-T12",
+            "title": "Custos por requisição"
+          },
+          {
+            "id": "ACV-604-T13",
+            "title": "Deploy, rollback e observabilidade de IA"
+          }
+        ]
+      },
+      {
+        "id": "ACV-605",
+        "title": "Projeto de conclusão e defesa técnica",
+        "originalSemester": "S6",
+        "primaryProject": "km-one",
+        "alsoApplies": [
+          "trevvos-commerce"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico",
+        "topics": [
+          {
+            "id": "ACV-605-T01",
+            "title": "Levantamento de requisitos v3"
+          },
+          {
+            "id": "ACV-605-T02",
+            "title": "Riscos e critérios arquiteturais"
+          },
+          {
+            "id": "ACV-605-T03",
+            "title": "Medição antes de otimizar"
+          },
+          {
+            "id": "ACV-605-T04",
+            "title": "Migrações sem indisponibilidade"
+          },
+          {
+            "id": "ACV-605-T05",
+            "title": "Estratégia de testes completa"
+          },
+          {
+            "id": "ACV-605-T06",
+            "title": "Teste de concorrência e carga"
+          },
+          {
+            "id": "ACV-605-T07",
+            "title": "Falhas parciais e recuperação"
+          },
+          {
+            "id": "ACV-605-T08",
+            "title": "Observabilidade ponta a ponta"
+          },
+          {
+            "id": "ACV-605-T09",
+            "title": "Análise de segurança e IA"
+          },
+          {
+            "id": "ACV-605-T10",
+            "title": "Custo, performance e escalabilidade"
+          },
+          {
+            "id": "ACV-605-T11",
+            "title": "ADRs e diagramas atualizados"
+          },
+          {
+            "id": "ACV-605-T12",
+            "title": "Threat modeling"
+          },
+          {
+            "id": "ACV-605-T13",
+            "title": "Documentação operacional"
+          },
+          {
+            "id": "ACV-605-T14",
+            "title": "Defesa de trade-offs"
+          },
+          {
+            "id": "ACV-605-T15",
+            "title": "Retest de conceitos frágeis"
+          }
+        ]
+      }
+    ]
+  },
+  "advancedEngineering": {
+    "weeks": [
+      {
+        "id": "ADV-W01",
+        "originalModule": "m1",
+        "week": 1,
+        "title": "Runtime, fundamentos e código determinístico",
+        "primaryProject": "connect-lab",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W02",
+        "originalModule": "m1",
+        "week": 2,
+        "title": "Complexidade formal",
+        "primaryProject": "connect-lab",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W03",
+        "originalModule": "m1",
+        "week": 3,
+        "title": "Estruturas de dados",
+        "primaryProject": "connect-lab",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W04",
+        "originalModule": "m1",
+        "week": 4,
+        "title": "Algoritmos e provas de correção",
+        "primaryProject": "connect-lab",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W05",
+        "originalModule": "m1",
+        "week": 5,
+        "title": "Design de código e refatoração",
+        "primaryProject": "connect-lab",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W06",
+        "originalModule": "m1",
+        "week": 6,
+        "title": "Estratégias de teste",
+        "primaryProject": "connect-lab",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W07",
+        "originalModule": "m1",
+        "week": 7,
+        "title": "Testes avançados e CI",
+        "primaryProject": "connect-lab",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W08",
+        "originalModule": "m1",
+        "week": 8,
+        "title": "Performance e revisão",
+        "primaryProject": "connect-lab",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W09",
+        "originalModule": "m2",
+        "week": 9,
+        "title": "Modelagem relacional",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W10",
+        "originalModule": "m2",
+        "week": 10,
+        "title": "Internos de SGBD",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W11",
+        "originalModule": "m2",
+        "week": 11,
+        "title": "MVCC e snapshots",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W12",
+        "originalModule": "m2",
+        "week": 12,
+        "title": "Isolamento e anomalias",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W13",
+        "originalModule": "m2",
+        "week": 13,
+        "title": "Locks e controle de concorrência",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W14",
+        "originalModule": "m2",
+        "week": 14,
+        "title": "Otimização de consultas",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W15",
+        "originalModule": "m2",
+        "week": 15,
+        "title": "PL/SQL e operação",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "condicional-conforme-requisito"
+      },
+      {
+        "id": "ADV-W16",
+        "originalModule": "m2",
+        "week": 16,
+        "title": "Teste de concorrência e defesa",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W17",
+        "originalModule": "m3",
+        "week": 17,
+        "title": "Atributos de qualidade e decisões",
+        "primaryProject": "km-one",
+        "alsoApplies": [
+          "trevvos-commerce"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W18",
+        "originalModule": "m3",
+        "week": 18,
+        "title": "Modularidade e dependências",
+        "primaryProject": "km-one",
+        "alsoApplies": [
+          "trevvos-commerce"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W19",
+        "originalModule": "m3",
+        "week": 19,
+        "title": "Clean/Hexagonal/Onion",
+        "primaryProject": "km-one",
+        "alsoApplies": [
+          "trevvos-commerce"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W20",
+        "originalModule": "m3",
+        "week": 20,
+        "title": "DDD estratégico",
+        "primaryProject": "km-one",
+        "alsoApplies": [
+          "trevvos-commerce"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W21",
+        "originalModule": "m3",
+        "week": 21,
+        "title": "DDD tático",
+        "primaryProject": "km-one",
+        "alsoApplies": [
+          "trevvos-commerce"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W22",
+        "originalModule": "m3",
+        "week": 22,
+        "title": "CQRS e fluxo de aplicação",
+        "primaryProject": "km-one",
+        "alsoApplies": [
+          "trevvos-commerce"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W23",
+        "originalModule": "m3",
+        "week": 23,
+        "title": "Modular Monolith",
+        "primaryProject": "km-one",
+        "alsoApplies": [
+          "trevvos-commerce"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W24",
+        "originalModule": "m3",
+        "week": 24,
+        "title": "Revisão e arquitetura evolutiva",
+        "primaryProject": "km-one",
+        "alsoApplies": [
+          "trevvos-commerce"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W25",
+        "originalModule": "m4",
+        "week": 25,
+        "title": "Fundamentos distribuídos",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W26",
+        "originalModule": "m4",
+        "week": 26,
+        "title": "Fronteiras de serviço",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W27",
+        "originalModule": "m4",
+        "week": 27,
+        "title": "Mensageria RabbitMQ",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W28",
+        "originalModule": "m4",
+        "week": 28,
+        "title": "Outbox/Inbox e deduplicação",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W29",
+        "originalModule": "m4",
+        "week": 29,
+        "title": "Saga e compensação",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W30",
+        "originalModule": "m4",
+        "week": 30,
+        "title": "Resiliência",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W31",
+        "originalModule": "m4",
+        "week": 31,
+        "title": "Escala e consistência",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W32",
+        "originalModule": "m4",
+        "week": 32,
+        "title": "Testes e arquitetura distribuída",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W33",
+        "originalModule": "m5",
+        "week": 33,
+        "title": "Sistemas operacionais e redes",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W34",
+        "originalModule": "m5",
+        "week": 34,
+        "title": "Containers",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W35",
+        "originalModule": "m5",
+        "week": 35,
+        "title": "CI/CD e supply chain",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W36",
+        "originalModule": "m5",
+        "week": 36,
+        "title": "Kubernetes",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "condicional-conforme-requisito"
+      },
+      {
+        "id": "ADV-W37",
+        "originalModule": "m5",
+        "week": 37,
+        "title": "Cloud e IaC",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W38",
+        "originalModule": "m5",
+        "week": 38,
+        "title": "Observabilidade",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W39",
+        "originalModule": "m5",
+        "week": 39,
+        "title": "SRE e confiabilidade",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      },
+      {
+        "id": "ADV-W40",
+        "originalModule": "m5",
+        "week": 40,
+        "title": "Incident response e revisão final",
+        "primaryProject": "trevvos-commerce",
+        "alsoApplies": [
+          "km-one"
+        ],
+        "curriculumStatus": "planejado-no-curriculo-unico"
+      }
+    ]
+  }
+}
