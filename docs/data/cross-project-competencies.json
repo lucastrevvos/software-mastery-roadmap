@@ -299,6 +299,20 @@
     "Vincular novo experimento ao conceito existente e atualizar status apenas pelo critério demonstrado.",
     "Cada projeto mantém suas próprias tarefas/entregas; este arquivo centraliza somente fundamentos, competências e transferências.",
     "No começo de cada sessão, consultar este arquivo e o progresso específico do projeto; reconciliar diferenças sem inventar conclusão.",
-    "Se não conseguir ler fonte atualizada, declarar limitação e não afirmar sincronização automática ou domínio."
-  ]
+    "Se não conseguir ler fonte atualizada, declarar limitação e não afirmar sincronização automática ou domínio.",
+    "Todas as 24 competencias da matriz avancada devem receber pratica em uma das tres frentes, com experimento isolado se nao houver requisito no produto. Planejamento nao modifica status de dominio."
+  ],
+  "curriculumCoverage": {
+    "path": "docs/ADVANCED_COMPETENCY_COVERAGE.md",
+    "advancedItems": 24,
+    "learningAndPracticeRequired": true,
+    "productionAdoptionRequired": false,
+    "status": "planejado; evidencias individuais devem ser registradas neste ledger",
+    "activeProjects": [
+      "connect-lab",
+      "km-one",
+      "trevvos-commerce"
+    ],
+    "retiredTrack": "Edge AI · Robotics · Physical AI"
+  }
 }
