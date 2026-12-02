@@ -23,13 +23,15 @@
       "featuredCurrent": true,
       "priority": "high",
       "updatedAt": "2026-12-02",
-      "purpose": "Aprofundar fundamentos e runtime isoladamente",
+      "purpose": "Aprofundar Node.js nativo, Express, runtime, DI manual e mecanismos internos do NestJS; migração didática quando útil.",
       "careerContext": "Frente ativa da estratégia Node.js",
-      "goal": "Aprofundar fundamentos e runtime isoladamente",
+      "goal": "Aprofundar Node.js nativo, Express, runtime, DI manual e mecanismos internos do NestJS; migração didática quando útil.",
       "stack": {
         "backend": [
           "Node.js",
-          "TypeScript"
+          "TypeScript",
+          "Express",
+          "NestJS (mecanismos internos)"
         ]
       },
       "requirements": [],
@@ -62,7 +64,7 @@
       "updatedAt": "2026-12-02",
       "purpose": "Produto Android nativo que ajuda motoristas de Uber/99 a avaliar ofertas e métricas de viagem; integrações e backend profissional evoluem por necessidades reais.",
       "careerContext": "Produto real da Trevvos e laboratório de arquitetura, produto mobile e engenharia de software.",
-      "goal": "Publicar o menor backend Node.js seguro na Azure e evoluir engenharia pelo DECA.",
+      "goal": "Publicar o menor backend NestJS seguro na Azure e evoluir engenharia pelo DECA.",
       "stack": {
         "mobile": [
           "Android nativo",
@@ -73,11 +75,12 @@
         ],
         "backendPlanned": [
           "Node.js",
-          "TypeScript (preferência)",
-          "Framework a decidir após auditoria"
+          "TypeScript",
+          "NestJS",
+          "pg"
         ],
         "dataPlanned": [
-          "Banco a confirmar após auditoria"
+          "PostgreSQL Neon"
         ],
         "cloudPlanned": [
           "Azure"
@@ -120,9 +123,9 @@
         },
         {
           "id": "nestjs",
-          "title": "Backend Node.js — MVP",
+          "title": "Backend NestJS — MVP",
           "status": "not-started",
-          "evidence": "Backend .NET histórico em auditoria; implementação Node.js e deploy não confirmados; framework ainda em decisão."
+          "evidence": "NestJS confirmado; backend .NET a preservar, implementação e deploy ainda não comprovados."
         },
         {
           "id": "azure",
@@ -145,8 +148,8 @@
         ],
         "aws": [],
         "azure": [
-          "Backend Node.js mínimo (planejado)",
-          "Banco a confirmar",
+          "Backend NestJS mínimo (planejado)",
+          "PostgreSQL Neon externo",
           "Azure como cloud principal"
         ]
       },
@@ -217,9 +220,9 @@
         "currentPhase": "Auditoria e definição do MVP Node.js",
         "currentTask": "Auditoria local somente leitura pelo Codex; relatório pendente.",
         "nextTasks": [
-          "Validar relatório e contratos Android",
-          "Escolher menor escopo e framework",
-          "Implementar e testar MVP",
+          "Preservar .NET e conciliar infraestrutura",
+          "Definir contratos, identidade e escopo mínimo",
+          "Implementar MVP NestJS com pg/Neon",
           "Publicar com segurança na Azure"
         ],
         "completedEvidence": [
@@ -241,10 +244,10 @@
           "note": "Houve ciclo de testes fechados; adequação de políticas e publicação ainda exigem trabalho."
         },
         {
-          "topic": "API Node.js, contratos e evolução modular",
+          "topic": "API NestJS, contratos e evolução modular",
           "status": "not-started",
           "when": "Futuro backend",
-          "note": "Framework a decidir; arquitetura modular avançada não é requisito inicial."
+          "note": "NestJS confirmado; arquitetura avançada não é requisito inicial."
         },
         {
           "topic": "PostgreSQL/Neon e modelagem de dados",
@@ -317,9 +320,9 @@
       "featuredCurrent": true,
       "priority": "high",
       "updatedAt": "2026-12-02",
-      "purpose": "Produto real e engenharia de domínio e arquitetura",
+      "purpose": "Produto real NestJS, engenharia de domínio e arquitetura; futura integração à infraestrutura Azure e identidade compartilhada da Trevvos.",
       "careerContext": "Frente ativa da estratégia Node.js",
-      "goal": "Produto real e engenharia de domínio e arquitetura",
+      "goal": "Produto real NestJS, engenharia de domínio e arquitetura; futura integração à infraestrutura Azure e identidade compartilhada da Trevvos.",
       "stack": {
         "backend": [
           "Node.js",
@@ -334,7 +337,8 @@
         "azure": []
       },
       "strategy": [
-        "Preservar progresso existente; aplicar DECA e registrar evidências."
+        "Preservar progresso existente; aplicar DECA e registrar evidências.",
+        "Integração futura confirmada; banco, processo e deployment a decidir; não implementar nesta missão."
       ],
       "phases": [],
       "progress": {
