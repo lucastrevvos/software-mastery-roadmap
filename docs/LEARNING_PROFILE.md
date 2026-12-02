@@ -61,3 +61,7 @@ Consultar [CAREER_STRATEGY.md](CAREER_STRATEGY.md). Não abrir nova trilha .NET;
 - [Progresso do catálogo](data/progress.json)
 
 Os fatos de KM One e Trevvos Commerce na fotografia de 02/12 foram relatados na conversa/Codex, **não foram verificados diretamente nos repositórios locais**. Conteúdo remoto das trilhas pode estar atrasado em relação aos arquivos locais. Não fazer merge, reset, checkout ou push dos projetos de produto como parte deste perfil.
+
+## Decisão pedagógica vigente — NestJS desde o MVP
+
+Connect Lab estuda Node nativo, Express, DI manual e mecanismos internos do NestJS, incluindo migração didática se útil. KM One começa diretamente com NestJS simples, pg e Neon: entrega em produção antes de evolução arquitetural. Commerce mantém NestJS e integração futura à plataforma Azure e identidade comum. Não repetir no produto uma migração artificial de framework. Nenhuma competência ou entrega é promovida por esta decisão.
