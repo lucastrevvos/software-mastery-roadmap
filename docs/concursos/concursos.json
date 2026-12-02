@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastVerified": "2026-12-01",
-  "lastVerifiedLabel": "01/12/2026",
+  "lastVerified": "2026-12-02",
+  "lastVerifiedLabel": "02/12/2026",
   "sourcesNote": "O radar é atualizado por verificações periódicas; não consulta bancas em tempo real ao abrir a página. Sempre confirme condições e prazos no edital.",
   "contests": [
     {
@@ -19,7 +19,7 @@
       "vacancies": "20 vagas + 80 CR em Florianópolis (referência de planejamento)",
       "source": "https://conhecimento.fgv.br/concursos/dataprev26",
       "priority": "Consultar resultado individual e classificação",
-      "notes": "Gabarito oficial PRELIMINAR publicado em 13/10/2026. Recursos de 14 a 15/10, prazo encerrado. 2ª retificação publicada em 04/11: vagas adicionais de reserva indígena/quilombola com distribuição dinâmica nacional e novas datas de avaliações; resultado da prova objetiva e respostas aos recursos publicados pela FGV em 18/11/2026; documentos de convocação para avaliações complementares também publicados em 18/11. Não foi possível extrair a lista completa ou confirmar classificação individual de Desenvolvimento de Software em Florianópolis. FGV publicou explicitamente Gabarito Oficial Definitivo da Prova Objetiva e Consulta individual — Resultado da Prova Objetiva em 19/11/2026. Conteúdo do gabarito por tipo e classificação individual ainda não conferidos. Estimativa pessoal Tipo 1: 37/70 e 59,5/115 (cartão a conferir). Resultado previsto para 14/01/2027. Comunicado FGV de 26/11: CCI disponível a partir de 30/11 para procedimentos complementares de 06/12; não constitui nova classificação. Em 30/11 a FGV publicou o link Consulta ao local para os procedimentos complementares; verificado em 01/12. Sem nova classificação final identificada.",
+      "notes": "Gabarito oficial PRELIMINAR publicado em 13/10/2026. Recursos de 14 a 15/10, prazo encerrado. 2ª retificação publicada em 04/11: vagas adicionais de reserva indígena/quilombola com distribuição dinâmica nacional e novas datas de avaliações; resultado da prova objetiva e respostas aos recursos publicados pela FGV em 18/11/2026; documentos de convocação para avaliações complementares também publicados em 18/11. Não foi possível extrair a lista completa ou confirmar classificação individual de Desenvolvimento de Software em Florianópolis. FGV publicou explicitamente Gabarito Oficial Definitivo da Prova Objetiva e Consulta individual — Resultado da Prova Objetiva em 19/11/2026. Conteúdo do gabarito por tipo e classificação individual ainda não conferidos. Estimativa pessoal Tipo 1: 37/70 e 59,5/115 (cartão a conferir). Resultado previsto para 14/01/2027. Comunicado FGV de 26/11: CCI disponível a partir de 30/11 para procedimentos complementares de 06/12; não constitui nova classificação. Em 30/11 a FGV publicou o link Consulta ao local para os procedimentos complementares; verificado em 01/12. Sem nova classificação final identificada. FGV identificou erro material no CCI da avaliação biopsicossocial de 06/12; candidatos devem consultar novamente o cartão. Local permanece inalterado. Não é nova classificação. Fonte: https://conhecimento.fgv.br/sites/default/files/concursos/01.12-comunicado.pdf",
       "userStage": "prova realizada; resultado objetivo 18/11 e consulta individual 19/11 disponíveis",
       "verified": true
     },
@@ -114,7 +114,7 @@
       "vacancies": "10 vagas em Desenvolvimento de Sistemas",
       "source": "https://www.cebraspe.org.br/concursos/cgu_26_affc",
       "priority": "Alta remuneração",
-      "notes": "Inscrições até 18h de 04/11. Isenção até 16/10. Aceita graduação superior em qualquer área reconhecida pelo MEC. Taxa R$ 170. ALERTA OFICIAL de 26/10/2026 (Cebraspe): há site FALSO de inscrição que induz pagamento por Pix. Usar EXCLUSIVAMENTE https://www.cebraspe.org.br/concursos/CGU_26_AFFC; notícia oficial: https://www.cebraspe.org.br/cebraspe-alerta-sobre-site-falso-para-inscricoes-em-concurso-da-cgu/.",
+      "notes": "Inscrições até 18h de 04/11. Isenção até 16/10. Aceita graduação superior em qualquer área reconhecida pelo MEC. Taxa R$ 170. ALERTA OFICIAL de 26/10/2026 (Cebraspe): há site FALSO de inscrição que induz pagamento por Pix. Usar EXCLUSIVAMENTE https://www.cebraspe.org.br/concursos/CGU_26_AFFC; notícia oficial: https://www.cebraspe.org.br/cebraspe-alerta-sobre-site-falso-para-inscricoes-em-concurso-da-cgu/. Retificação oficial do critério de proporcionalidade de gênero na formação das listas de aprovados nas objetivas por especialidade, lotação e modalidade. Fonte: https://cdn.cebraspe.org.br/concursos/cgu_26_affc/arquivos/4DE977F5608C32F1E318C570AA93F880288284CA0F7EF84ABC49DF392120FE37.pdf",
       "userStage": "não informado",
       "verified": true
     },
@@ -1418,7 +1418,7 @@
       "vacancies": "5 vagas imediatas + cadastro de reserva",
       "source": "https://furb.selecao.net.br/informacoes/584/",
       "priority": "Prioridade máxima SC — 5 vagas em Florianópolis/São José",
-      "notes": "ERRATA N.º 01 publicada em 12/11/2026: requisito alterado para 'conclusão de curso superior específico na área de informática, com registro no respectivo Conselho Regional, se houver'; 5 vagas + CR; CNH B não consta no requisito retificado. Tecnólogo em ADS não é citado nominalmente, mas é graduação superior na área de informática; confirmar aceitação formal com a banca antes de pagar. Inscrições abertas 13/11 a 14/12; isenção até 19/11. Fonte: https://anexos-r2.selecao.net.br/uploads/342/concursos/584/anexos/b7e09599-23d2-4f39-9239-387a37b6afa3.pdf",
+      "notes": "ERRATA N.º 01 publicada em 12/11/2026: requisito alterado para 'conclusão de curso superior específico na área de informática, com registro no respectivo Conselho Regional, se houver'; 5 vagas + CR; CNH B não consta no requisito retificado. Tecnólogo em ADS não é citado nominalmente, mas é graduação superior na área de informática; confirmar aceitação formal com a banca antes de pagar. Inscrições abertas 13/11 a 14/12; isenção até 19/11. Fonte: https://anexos-r2.selecao.net.br/uploads/342/concursos/584/anexos/b7e09599-23d2-4f39-9239-387a37b6afa3.pdf Resultado da isenção publicado em 30/11; recursos de 01 a 02/12, respostas em 08/12. Inscrições até 14/12 e pagamento até 15/12. Fonte: https://furb.selecao.net.br/informacoes/584/",
       "userStage": "não informado",
       "verified": true
     },
@@ -1438,7 +1438,7 @@
       "vacancies": "1 vaga imediata + cadastro de reserva",
       "source": "https://furb.selecao.net.br/informacoes/584/",
       "priority": "Prioridade SC — oportunidade adicional de TI na Grande Florianópolis",
-      "notes": "ERRATA N.º 01 de 12/11/2026: exige ensino médio e educação profissional técnica na área de atuação, com registro em conselho quando houver; não confirma substituição do curso técnico por Tecnólogo ADS. 1 vaga + CR. Inscrições 13/11 a 14/12, isenção até 19/11. Fonte: https://anexos-r2.selecao.net.br/uploads/342/concursos/584/anexos/b7e09599-23d2-4f39-9239-387a37b6afa3.pdf",
+      "notes": "ERRATA N.º 01 de 12/11/2026: exige ensino médio e educação profissional técnica na área de atuação, com registro em conselho quando houver; não confirma substituição do curso técnico por Tecnólogo ADS. 1 vaga + CR. Inscrições 13/11 a 14/12, isenção até 19/11. Fonte: https://anexos-r2.selecao.net.br/uploads/342/concursos/584/anexos/b7e09599-23d2-4f39-9239-387a37b6afa3.pdf Resultado da isenção publicado em 30/11; recursos de 01 a 02/12, respostas em 08/12. Inscrições até 14/12 e pagamento até 15/12. Fonte: https://furb.selecao.net.br/informacoes/584/",
       "userStage": "não informado",
       "verified": true
     },
@@ -1838,6 +1838,21 @@
       "name": "Dataprev 2026 — consulta ao local publicada em 30/11",
       "note": "Confirmada em 01/12 na página oficial FGV. Procedimentos complementares previstos para 06/12 conforme comunicado anterior. Não constitui classificação final.",
       "url": "https://conhecimento.fgv.br/concursos/dataprev26"
+    },
+    {
+      "name": "Dataprev — comunicado de 01/12: correção do CCI",
+      "note": "FGV identificou erro material no CCI da avaliação biopsicossocial de 06/12; candidatos devem consultar novamente o cartão. Local permanece inalterado. Não é nova classificação.",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/01.12-comunicado.pdf"
+    },
+    {
+      "name": "CGU — Edital 5 de 26/11: retificação",
+      "note": "Retificação oficial do critério de proporcionalidade de gênero na formação das listas de aprovados nas objetivas por especialidade, lotação e modalidade.",
+      "url": "https://cdn.cebraspe.org.br/concursos/cgu_26_affc/arquivos/4DE977F5608C32F1E318C570AA93F880288284CA0F7EF84ABC49DF392120FE37.pdf"
+    },
+    {
+      "name": "IMA/SC — resultado de isenção e recursos até 02/12",
+      "note": "Resultado da isenção publicado em 30/11; recursos de 01 a 02/12, respostas em 08/12. Inscrições até 14/12 e pagamento até 15/12.",
+      "url": "https://furb.selecao.net.br/informacoes/584/"
     }
   ]
 }
