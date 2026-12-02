@@ -243,3 +243,7 @@ software-mastery-roadmap/
 ---
 
 Atualizado continuamente conforme o avanço real nos cursos e nos laboratórios.
+
+## Método de execução vigente
+
+DECA para aprender, TDD para construir, arquitetura evolutiva para crescer. O proprietário executa manualmente toda a construção e operação do novo backend; Codex audita/revisa, com exceção limitada à preparação histórica do repositório na Missão 04. [Política completa](docs/CAREER_STRATEGY.md).
