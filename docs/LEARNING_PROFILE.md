@@ -1,6 +1,6 @@
 # Perfil unificado de aprendizagem — Backend / Engenharia de Software
 
-**Atualização:** 02/12/2026 · **Fonte de verdade:** [cross-project-competencies.json](data/cross-project-competencies.json)
+**Atualização:** 02/12/2026 · **Currículo único:** [SHARED_CURRICULUM.md](SHARED_CURRICULUM.md) · **Fonte de verdade das evidências:** [cross-project-competencies.json](data/cross-project-competencies.json)
 
 Este documento é o **perfil pedagógico de conceitos** usado em paralelo por **Connect Lab (Node.js)**, **KM One (C#/.NET)** e **Trevvos Commerce (NestJS/TypeScript)**. Não é currículo profissional nem substitui histórico de entregas. O objetivo é **aprender o fundamento uma vez, consolidar e transferir**, não repetir a mesma aula em três chats.
 
