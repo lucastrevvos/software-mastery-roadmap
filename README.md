@@ -2,7 +2,7 @@
 
 > **Perfil unificado de aprendizagem (DECA):** [Abrir perfil transversal](docs/LEARNING_PROFILE.md) · [Ledger de competências por conceito](docs/data/cross-project-competencies.json). Connect Lab, KM One e Trevvos Commerce compartilham um único histórico conceitual: sem repetir fundamentos conhecidos; transferência entre stacks com evidência; nenhuma competência marcada como dominada só por quiz ou trabalho do Codex.
 
-Repositório oficial da formação **Full Stack Software Architect & Cloud Engineer** e do **Programming Mastery Lab**.
+Repositório oficial da formação **Backend Software Engineering & Azure Cloud** e do **Programming Mastery Lab**.
 
 Este repositório é a fonte da verdade para quatro coisas diferentes:
 
@@ -17,6 +17,10 @@ Este repositório é a fonte da verdade para quatro coisas diferentes:
 > **Política atual (02/12/2026):** apenas Connect Lab, KM One e Trevvos Commerce são frentes ativas. [Currículo transversal](docs/SHARED_CURRICULUM.md) · [Cobertura obrigatória das 24 competências avançadas](docs/ADVANCED_COMPETENCY_COVERAGE.md) · [Acervos históricos](docs/LEGACY_TRACKS_MIGRATION.md). Conteúdo avançado será praticado nos três projetos, mesmo quando exigir experimento isolado, sem impor tecnologia injustificada à produção. A trilha Edge AI/Robotics/Physical AI foi retirada do site; histórico Git preservado.
 
 > As seções abaixo sobre AcervoLab, Engenharia Avançada e OrderOps documentam **currículos históricos**, não recomendações para abrir ou continuar projetos paralelos.
+
+## Direção profissional vigente — 02/12/2026
+
+**Node.js/TypeScript como especialidade; Azure como cloud principal; recolocação e entrega real como prioridades.** [Plano estratégico vigente](docs/CAREER_STRATEGY.md). Connect Lab mantém fundamentos, KM One migra para o menor MVP Node.js seguro e evolui em produção, Trevvos Commerce mantém NestJS. C#/.NET é experiência complementar e fica pausado como trilha ativa. O framework do KM One será decidido após auditoria local. Os registros anteriores abaixo são históricos quando divergirem desta política; não representam novas frentes ativas.
 
 ## Production Engineering Lab — OrderOps
 
@@ -91,7 +95,7 @@ Motor adaptativo de estudos para CASAN e CGU: prioridades por conteúdo do edita
 - [Método e transparência do algoritmo](docs/concursos/estudos/MOTOR_ADAPTATIVO.md)
 - O histórico inserido no CME permanece no navegador e deve ser exportado em JSON para backup/arquivamento; não há escrita automática no repositório.
 
-## Estado atual
+## Estado registrado anteriormente — histórico de cursos e credenciais
 
 - **CS50x:** concluído em 17/09/2026 — certificado oficial: https://certificates.cs50.io/45c5bcfe-b8cc-4aac-ad26-96b3f4824997.pdf?size=letter. Final Project: **LifeBoard** — https://github.com/lucastrevvos/lifeboard · demo: https://youtu.be/9Tg2Lx1C2bk.
 - **freeCodeCamp JavaScript Certification:** em andamento e agora é a **trilha principal ativa**. Posição registrada: Variables and Strings; próximo exercício: Build a Sentence Maker.
@@ -130,7 +134,7 @@ Não entram como cursos independentes: trilhas guiadas por IA, documentos e arti
 - Aparece no catálogo ao lado do LFS101, antes dos conteúdos de redes; é uma credencial introdutória de conscientização em segurança, não exame profissional.
 - **Situação:** não iniciado.
 
-## Estratégia de execução — Employment First
+## Estratégia histórica de execução — Employment First (substituída pela direção vigente)
 
 O roadmap é executado em **janelas de imersão**, não como uma lista de tecnologias estudadas em paralelo.
 
@@ -157,7 +161,7 @@ Ordem estratégica atual:
 > Empregabilidade Gate #2: após o Full Stack Open, ampliar candidaturas para posições Node/React/TypeScript Full Stack.
 
 
-## Aprendizado integrado aos projetos
+## Aprendizado integrado aos projetos — registro histórico
 
 Os temas internos de DDD, C4/ADRs, consistência, mensageria, resiliência, observabilidade, containers, CI/CD, integração full stack, IA aplicada e defesa de arquitetura não são mais cursos avulsos da trilha principal.
 
