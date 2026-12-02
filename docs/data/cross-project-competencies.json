@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-02",
+  "kind": "cross-project-concept-ledger",
+  "purpose": "Perfil pedagógico transversal para Connect Lab, KM One e Trevvos Commerce. Não é currículo profissional nem certificado de domínio.",
+  "projects": {
+    "connect-lab": {
+      "name": "Connect Lab",
+      "stack": "Node.js/TypeScript/Express",
+      "role": "Laboratório de fundamentos de backend; inspiração em requisitos públicos de atendimento digital",
+      "source": "docs/connect-lab/PROGRESS.md",
+      "state": "M01 56 desafios introdutórios registrados no GitHub em 2026-12-01; relatos posteriores de avanço devem ser reconciliados"
+    },
+    "km-one": {
+      "name": "KM One Backend",
+      "stack": "C#/.NET/ASP.NET Core/EF Core/PostgreSQL",
+      "role": "Produto real; contratos HTTP, autenticação e persistência",
+      "source": "Conversa DECA 2026-12-02 e ObservedOfferRepositoryTests.cs fornecido pelo usuário",
+      "state": "4 testes de repositório aprovados pelo Codex em PostgreSQL isolado; HTTP 001–006 discutidos, HTTP 007 ainda sem resposta"
+    },
+    "trevvos-commerce": {
+      "name": "Trevvos Commerce",
+      "stack": "TypeScript/NestJS; persistência e cloud conforme evolução real",
+      "role": "Produto de comércio; estoque, pedidos, integrações e operação",
+      "source": "Conversa de projeto 2026-12-02",
+      "state": "COM-001 discutido e respondido; COM-002 apresentado sem resposta confirmada. Não confundir com OrderOps/Production Engineering Lab legado."
+    }
+  },
+  "methodology": {
+    "method": "DECA; conceito primeiro, implementação depois, transferência entre stacks por último; Runtime Lens para qualquer exemplo de código",
+    "sourceOfTruth": "Este arquivo agrega evidências transversais. Os progressos por projeto e o docs/data/mastery.json legado permanecem históricos primários. Atualizar com evidência por commit; não há sincronização automática.",
+    "statuses": {
+      "apresentado": "Já ouviu/recebeu explicação; não há demonstração suficiente",
+      "reconhecido": "Acertou exercício ou explicou ponto central; sem gate de domínio",
+      "praticado-com-ajuda": "Executou experimento ou aprovou teste com orientação/Codex; autonomia ainda não demonstrada",
+      "demonstrado": "Evidência pessoal de implementação/diagnóstico sem ajuda no mesmo contexto",
+      "transferido": "Aplicou em novo contexto/stack com evidência",
+      "retido": "Transferência e revisão espaçada comprovadas",
+      "pendente": "Não há evidência suficiente de estudo"
+    },
+    "rule": "Se conceito já apresentado ou reconhecido, referenciar brevemente em vez de repetir aula. Se praticado com ajuda, propor aplicação curta sem reensinar. Só ensinar fundamentos completos quando novos ou quando a lacuna aparecer. Não dispensar verificação de segurança crítica.",
+    "masteryScale": "Usar escala 0–7 do docs/data/mastery.json; não atribuir nível >=4 sem evidência própria e não inferir domínio por respostas de múltipla escolha ou trabalho do Codex."
+  },
+  "competencies": [
+    {
+      "id": "http-methods-routing",
+      "concept": "HTTP, roteamento, contratos e middleware",
+      "status": "praticado-com-ajuda",
+      "evidence": [
+        {
+          "project": "connect-lab",
+          "detail": "Servidor HTTP nativo, Express, roteamento, middleware e testes iniciais; experimentos com sucesso relatado no PROGRESS.md"
+        }
+      ],
+      "transfer": {
+        "to": "km-one",
+        "next": "Aplicar conceitos no pipeline ASP.NET Core sem nova aula de HTTP básico"
+      }
+    },
+    {
+      "id": "http-auth-status",
+      "concept": "Autenticação vs autorização; 401, 403 e 404",
+      "status": "reconhecido",
+      "evidence": [
+        {
+          "project": "km-one",
+          "detail": "HTTP 001–005: respostas corretas para B/B/B, HTTP 004 respondeu B incorretamente e recebeu correção para 404; HTTP 005 respondeu A corretamente"
+        }
+      ],
+      "transfer": {
+        "to": "connect-lab/trevvos-commerce",
+        "next": "Reusar a distinção sem novo quiz introdutório; aplicar teste HTTP com token ausente/inválido e acesso negado"
+      }
+    },
+    {
+      "id": "bola-idor-object-auth",
+      "concept": "BOLA/IDOR e isolamento por identidade autenticada",
+      "status": "reconhecido",
+      "evidence": [
+        {
+          "project": "km-one",
+          "detail": "HTTP 003, 005 e 006 respondidos corretamente; UserId proveniente do token validado e filtro por proprietário; teste HTTP 007 ainda não respondido"
+        }
+      ],
+      "transfer": {
+        "to": "connect-lab/trevvos-commerce",
+        "next": "Não reensinar BOLA; aplicar ao tenant/conversa/pedido com teste negativo; domínio ainda pendente"
+      }
+    },
+    {
+      "id": "tests-repository-vs-http",
+      "concept": "Testes de repositório versus testes HTTP de integração",
+      "status": "reconhecido",
+      "evidence": [
+        {
+          "project": "km-one",
+          "detail": "DECA HTTP 001 respondeu B corretamente; repositório real tem 4 testes aprovados segundo relatório do Codex"
+        }
+      ],
+      "transfer": {
+        "to": "trevvos-commerce",
+        "next": "Transferir ao teste de endpoint NestJS; não repetir teoria de camadas de teste"
+      }
+    },
+    {
+      "id": "postgres-test-isolation",
+      "concept": "Isolamento de dados e Fail Fast em banco de testes",
+      "status": "praticado-com-ajuda",
+      "evidence": [
+        {
+          "project": "km-one",
+          "detail": "Configurou trevvos_kmone_test, usuário restrito e env de testes; CodeX verificou conexão e relatou 4 PASS, 0 FAIL, 0 dados residuais; validação em CreateOptions/GetTestConnectionString"
+        }
+      ],
+      "transfer": {
+        "to": "trevvos-commerce",
+        "next": "Reusar princípio com PostgreSQL/test containers; comparar tecnologias, sem repetir criação de usuário/banco passo a passo"
+      }
+    },
+    {
+      "id": "idempotency-retries",
+      "concept": "Idempotência, reenvio e conflito de atualização",
+      "status": "praticado-com-ajuda",
+      "evidence": [
+        {
+          "project": "km-one",
+          "detail": "SaveIdempotentlyAsync_RetryAfterEnrichment_ReturnsAlreadyExists e testes no PostgreSQL; implementação não é prova de autoria independente"
+        },
+        {
+          "project": "connect-lab",
+          "detail": "Contratos e invariantes aplicados em cenários de atendimento; domínio global ainda não verificado"
+        }
+      ],
+      "transfer": {
+        "to": "trevvos-commerce",
+        "next": "Usar idempotency key ao registrar pedidos/pagamentos; pedir aplicação ou edge case, não uma aula inteira"
+      }
+    },
+    {
+      "id": "async-concurrency",
+      "concept": "Concorrência assíncrona, ordem de execução e race conditions",
+      "status": "praticado-com-ajuda",
+      "evidence": [
+        {
+          "project": "connect-lab",
+          "detail": "Experimentos de Promise, async/await, Promise.all, microtasks, starvation, race conditions e limites de concorrência; PROGRESS.md nível introdutório"
+        },
+        {
+          "project": "km-one",
+          "detail": "Teste de concorrência EF Core com DbUpdateConcurrencyException aprovado segundo Codex"
+        }
+      ],
+      "transfer": {
+        "to": "trevvos-commerce",
+        "next": "Analisar overselling e reservas atômicas; distinguir I/O concorrente de paralelismo de CPU"
+      }
+    },
+    {
+      "id": "parallelism-workers",
+      "concept": "Paralelismo, workers, memória compartilhada e operações atômicas",
+      "status": "praticado-com-ajuda",
+      "evidence": [
+        {
+          "project": "connect-lab",
+          "detail": "Worker Threads, structured clone, ArrayBuffer transfer, SharedArrayBuffer, Atomics.load/store/add e worker pool; experiências relatadas no PROGRESS.md, gate de runtime pendente"
+        }
+      ],
+      "transfer": {
+        "to": "km-one",
+        "next": "Apontar diferenças reais de ThreadPool/Task em .NET versus workers Node, sem reensinar definição de paralelismo"
+      }
+    },
+    {
+      "id": "node-runtime",
+      "concept": "Runtime Node, V8/libuv, event loop, stack/heap, GC",
+      "status": "praticado-com-ajuda",
+      "evidence": [
+        {
+          "project": "connect-lab",
+          "detail": "M01 com desafios introdutórios de call stack, heap, GC, event loop, microtasks/nextTick e I/O; gate completo pendente"
+        }
+      ],
+      "transfer": {
+        "to": "km-one/trevvos-commerce",
+        "next": "Focar diferenças de CLR/.NET ou NestJS, não reiniciar ensino de stack/heap/GC"
+      }
+    },
+    {
+      "id": "streams-backpressure",
+      "concept": "Streams, Buffer, pipeline e backpressure",
+      "status": "praticado-com-ajuda",
+      "evidence": [
+        {
+          "project": "connect-lab",
+          "detail": "Aulas 051–056 Readable, Writable, Pipeline, Transform, Duplex e falhas; Buffer/encoding ainda pendente no PROGRESS.md remoto"
+        }
+      ],
+      "transfer": {
+        "to": "km-one/trevvos-commerce",
+        "next": "Aplicar upload/streaming somente se aparecer necessidade, sem repetir aula de pipeline"
+      }
+    },
+    {
+      "id": "testing-tdd-doubles",
+      "concept": "Testes, TDD, Stub, Fake, Spy, Mock e testes de caracterização",
+      "status": "praticado-com-ajuda",
+      "evidence": [
+        {
+          "project": "connect-lab",
+          "detail": "Primeiros testes e ciclos TDD, doubles, cenários negativos, mutação e FSM; execução relatada no PROGRESS.md"
+        }
+      ],
+      "transfer": {
+        "to": "km-one/trevvos-commerce",
+        "next": "Transferir para xUnit ou Jest; ensinar diferenças de frameworks, não fundamentos novamente"
+      }
+    },
+    {
+      "id": "domain-invariants-stock",
+      "concept": "Invariantes de negócio, estoque central e risco de overselling",
+      "status": "reconhecido",
+      "evidence": [
+        {
+          "project": "trevvos-commerce",
+          "detail": "COM-001: discutida redução de estoque compartilhado de 50 para 47 após venda de 3; COM-002 SKU por tenant apresentado sem resposta"
+        }
+      ],
+      "transfer": {
+        "to": "km-one/connect-lab",
+        "next": "Transferir conceito de invariante; concorrência de estoque e transações ainda exigem validação prática"
+      }
+    },
+    {
+      "id": "architecture-ddd-patterns",
+      "concept": "Camadas, monólito modular, entidades, SOLID e padrões",
+      "status": "apresentado",
+      "evidence": [
+        {
+          "project": "connect-lab",
+          "detail": "Service/Router/middleware e separações incrementais praticadas"
+        },
+        {
+          "project": "acervolab-historico",
+          "detail": "Strategy, Adapter, SRP/OCP/DIP e POO apresentados; gates de domínio não confirmados"
+        }
+      ],
+      "transfer": {
+        "to": "km-one/trevvos-commerce",
+        "next": "Ao encontrar padrão real, fazer reconhecimento curto e seguir para decisão concreta; sem promover domínio geral de DDD/SOLID"
+      }
+    },
+    {
+      "id": "release-recovery",
+      "concept": "Git tags, histórico rastreável e builds recuperáveis",
+      "status": "praticado-com-ajuda",
+      "evidence": [
+        {
+          "project": "km-one",
+          "detail": "RC 1.0.16 Android com tag, APK/AAB, checksums, política de recuperação e teste de download reportados pelo Codex; execução própria independente não demonstrada"
+        }
+      ],
+      "transfer": {
+        "to": "trevvos-commerce",
+        "next": "Aplicar versionamento/rollback no serviço sem repetir definições de tag/commit"
+      }
+    },
+    {
+      "id": "com-sku-tenant",
+      "concept": "Unicidade de SKU por tenant",
+      "status": "apresentado",
+      "evidence": [
+        {
+          "project": "trevvos-commerce",
+          "detail": "COM-002 apresentado em conversa; resposta/implementação não confirmadas"
+        }
+      ],
+      "transfer": {
+        "to": "km-one",
+        "next": "Não marcar compreendido até resolução; introduzir ao trabalhar constraints e índices únicos"
+      }
+    }
+  ],
+  "checkpoints": [
+    {
+      "project": "connect-lab",
+      "next": "Reconciliar Aula 057 e eventuais avanços locais além do PROGRESS.md remoto; gate completo de runtime pendente"
+    },
+    {
+      "project": "km-one",
+      "next": "DECA HTTP 007 (GET /kmone/offers deve listar apenas ofertas do motorista autenticado); então primeiro teste HTTP real"
+    },
+    {
+      "project": "trevvos-commerce",
+      "next": "COM-002 (regra de SKU por tenant) ainda pendente de resposta registrada"
+    }
+  ],
+  "updatePolicy": [
+    "Registrar cada evidência uma única vez pelo ID do conceito, mesmo quando aplicada em vários projetos.",
+    "Vincular novo experimento ao conceito existente e atualizar status apenas pelo critério demonstrado.",
+    "Cada projeto mantém suas próprias tarefas/entregas; este arquivo centraliza somente fundamentos, competências e transferências.",
+    "No começo de cada sessão, consultar este arquivo e o progresso específico do projeto; reconciliar diferenças sem inventar conclusão.",
+    "Se não conseguir ler fonte atualizada, declarar limitação e não afirmar sincronização automática ou domínio."
+  ]
+}
