@@ -1,6 +1,6 @@
 # Currículo transversal — Connect Lab, KM One e Trevvos Commerce
 
-**02/12/2026 | Versão inicial.** Este é o mapa único **do que aprender**, distinto do [perfil/evidências](LEARNING_PROFILE.md) e do [ledger estruturado de conceitos](data/cross-project-competencies.json), que registram **o que foi de fato visto, aplicado e transferido**.
+**02/12/2026 | Revisão estratégica: Node.js e MVP primeiro.** Este é o mapa único **do que aprender**, distinto do [perfil/evidências](LEARNING_PROFILE.md) e do [ledger estruturado de conceitos](data/cross-project-competencies.json), que registram **o que foi de fato visto, aplicado e transferido**.
 
 ## Consolidação dos currículos antigos (02/12/2026)
 
@@ -12,15 +12,19 @@ A trilha **Edge AI · Robotics · Physical AI** também foi retirada do roadmap 
 
 Veja [LEGACY_TRACKS_MIGRATION.md](LEGACY_TRACKS_MIGRATION.md) para a decisão e as lacunas; [data/legacy-curriculum-mapping.json](data/legacy-curriculum-mapping.json) liga os **312 tópicos e 40 semanas** aos três projetos. Ser mapeado **não significa estudado, implementado ou dominado**. Manter o histórico, as notas e evidências intactos.
 
+## Direção ativa
+
+[Decisão estratégica e marcos de entrega](CAREER_STRATEGY.md): Node.js/TypeScript como ecossistema principal, Azure como cloud dos produtos, .NET pausado e preservado. KM One publica o MVP seguro antes de evoluções arquiteturais; Connect Lab mantém fundamentos isolados e Commerce continua NestJS. O framework inicial do KM One ainda não foi escolhido. Toda a cobertura avançada permanece obrigatória, sem bloquear o lançamento.
+
 ## Princípio central
 
 **Cada fundamento tem um ID conceitual único.** Não devemos criar três aulas de BOLA, paralelismo, idempotência ou TDD porque o problema reaparece em Node, .NET ou NestJS. O problema real define **onde aplicar**; as diferenças de runtime, framework, ORM e cloud definem **o que aprender de novo**. Nenhum projeto fica bloqueado aguardando que outro termine.
 
 | Domínio universal (currículo) | Primeira fonte de evidência conhecida | Próxima aplicação / lacuna |
 | --- | --- | --- |
-| Runtime, stack, heap, GC, event loop, I/O | Connect Lab M01 (nível introdutório) | Diferenças CLR/Task/ThreadPool no KM One; gate completo do Node ainda pendente |
+| Runtime, stack, heap, GC, event loop, I/O | Connect Lab M01 (nível introdutório) | Transferir mecanismos Node.js para o backend KM One; gate completo do Node ainda pendente |
 | Concorrência × paralelismo; workers; atomicidade | Connect Lab M01; concorrência EF Core no KM One | Locks e reservas de estoque no Commerce; transferência sem refazer definição |
-| HTTP, REST, roteamento, middleware | Connect Lab (Node HTTP/Express) | ASP.NET Core e NestJS: testar particularidades dos pipelines |
+| HTTP, REST, roteamento, middleware | Connect Lab (Node HTTP/Express) | Framework Node.js a decidir no KM One; NestJS no Commerce: testar particularidades dos pipelines |
 | Autenticação, autorização, BOLA/IDOR, 401/403/404 | KM One HTTP 001–006 (quiz; 004 corrigido) | Teste HTTP real por usuário; isolamento por tenant no Commerce |
 | Persistência e SQL; migrations; integridade | KM One: 4 testes PostgreSQL relatados; SQL histórico do roadmap | Aprender transações, índices, MVCC, isolamento sob pressão real |
 | Idempotência, retries, concorrência de gravação | KM One: contrato de ofertas e testes de repositório | Pedidos e pagamentos Commerce; teste negativo de duplicidade |
@@ -50,7 +54,7 @@ Não há mais tópicos avançados descartados simplesmente por não surgirem com
 ## Retomadas atuais (fotografia, não sincronização em tempo real)
 
 - **Connect Lab:** o GitHub registrava 56 aulas/desafios introdutórios até 01/12/2026; o avanço posterior relatado ainda requer conciliação com o remoto. Próximo gate: consolidar runtime, especialmente Buffer/módulos/TypeScript e transferência.
-- **KM One:** repositório PostgreSQL testado (4 PASS). O conteúdo conceitual BOLA/401/403/404 já passou por várias perguntas; **não criar mais um desafio de múltipla escolha equivalente ao HTTP 007** apenas para repetir o fundamento. O próximo passo produtivo é preparar um teste HTTP com token ausente e autenticação válida/isolamento.
+- **KM One:** repositório PostgreSQL testado (4 PASS). O conteúdo conceitual BOLA/401/403/404 já passou por várias perguntas; **não criar mais um desafio de múltipla escolha equivalente ao HTTP 007** apenas para repetir o fundamento. Essas evidências pertencem ao backend .NET histórico. Próximo passo: auditoria local somente leitura, definição do MVP Node.js e reprodução dos contratos e testes críticos; não declarar a migração ou o deploy concluídos.
 - **Trevvos Commerce:** COM-001 reconhecido (estoque central compartilhado); COM-002 SKU único por tenant ainda não confirmado. Ao tratar concorrência, recuperar conhecimentos dos workers/atomics/EF, mas explicar mecanismos reais da persistência em vez de confundir memória compartilhada com transação SQL.
 
 ## Limites
