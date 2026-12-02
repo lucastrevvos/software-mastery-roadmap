@@ -16,3 +16,15 @@ Site oficial atualizado https://www.trevvos.com.br/ consultado em 02/12/2026: Co
 DECA: um pequeno passo, conceito contextual, estudante implementa e executa, tutor revisa, Runtime Lens em exemplos de código, evidência e reteste. Codex não constrói produto inteiro; apenas apoio pontual e incidentes isolados quando autorizados. Preservar histórico e manual Git do OrderOps, sem reiniciar fundamentos. Currículo 29 módulos/362 tópicos local reportado; adaptar aplicação e ordem, sem deletar evidências. KM One não será reescrito.
 ## Primeiro desafio COM-001
 Modelar a distinção Produto interno vs Anúncio de canal (um produto pode aparecer em vários canais; identificadores externos, preço e estado podem diferir). Definir quem é fonte de verdade e como relacionar o tenant antes de escolher entidades e tabelas. Depois verificar repositório e iniciar primeira fatia vertical. Nenhum recurso AWS criado, nenhuma implementação ou alteração no produto existente. Decisões de arquitetura propostas, não aprovadas definitivamente.
+
+## Diário DECA — Commerce
+| Experimento | Evidência | Estado |
+| --- | --- | --- |
+| COM-001 | Escolheu B, raciocínio opcional não informado. Identificou estoque físico compartilhado e anúncios com disponibilidade sincronizada. Exemplo simplificado: 50 menos 3 = 47, sem reservas ou alocação por canal; publicação externa pode atrasar. | conceito validado nesta atividade |
+
+### Decisões e hipóteses de domínio
+- Produto interno e anúncio externo são conceitos distintos. Estoque físico compartilhado no cenário didático; não duplicar saldo por anúncio. Autoridade sobre estoque e política de sincronização precisam ser definidas para o MVP; não pressupor Commerce como fonte universal se houver ERP externo.
+- Disponibilidade desejada e disponibilidade efetivamente publicada podem divergir. Overselling, reservas, idempotência e reconciliação serão estudados quando o fluxo exigir. Nenhuma implementação ou tecnologia adicional aprovada neste experimento.
+
+### Próximo passo
+COM-002 — isolamento multi-tenant: duas empresas independentes podem utilizar o mesmo SKU comercial; identificar escopo da identidade e das consultas antes de modelar banco. Proposta inicial de unicidade por tenant para SKU interno no MVP (a validar), identificador interno distinto e autorização por associação do usuário. Não criar entidades/tabelas ainda. Avançar rapidamente para a primeira fatia NestJS, sem repetir fundamentos já validados no Connect Lab. Nenhum módulo dominado.
