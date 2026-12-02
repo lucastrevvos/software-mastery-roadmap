@@ -14,7 +14,7 @@ Veja [LEGACY_TRACKS_MIGRATION.md](LEGACY_TRACKS_MIGRATION.md) para a decisão e 
 
 ## Direção ativa
 
-[Decisão estratégica e marcos de entrega](CAREER_STRATEGY.md): Node.js/TypeScript como ecossistema principal, Azure como cloud dos produtos, .NET pausado e preservado. KM One publica o MVP seguro antes de evoluções arquiteturais; Connect Lab mantém fundamentos isolados e Commerce continua NestJS. O framework inicial do KM One ainda não foi escolhido. Toda a cobertura avançada permanece obrigatória, sem bloquear o lançamento.
+[Decisão estratégica e marcos de entrega](CAREER_STRATEGY.md): Node.js/TypeScript como ecossistema principal, Azure como cloud dos produtos, .NET pausado e preservado. KM One publica o MVP seguro antes de evoluções arquiteturais; Connect Lab mantém fundamentos isolados e Commerce continua NestJS. NestJS está confirmado desde o MVP do KM One (TypeScript, pg, Neon, Azure); Node nativo, Express, DI manual e mecanismos internos do NestJS ficam no Connect Lab. Commerce integrará futuramente infraestrutura e identidade da Trevvos; não antecipar arquitetura. Toda a cobertura avançada permanece obrigatória, sem bloquear o lançamento.
 
 ## Princípio central
 
@@ -24,7 +24,7 @@ Veja [LEGACY_TRACKS_MIGRATION.md](LEGACY_TRACKS_MIGRATION.md) para a decisão e 
 | --- | --- | --- |
 | Runtime, stack, heap, GC, event loop, I/O | Connect Lab M01 (nível introdutório) | Transferir mecanismos Node.js para o backend KM One; gate completo do Node ainda pendente |
 | Concorrência × paralelismo; workers; atomicidade | Connect Lab M01; concorrência EF Core no KM One | Locks e reservas de estoque no Commerce; transferência sem refazer definição |
-| HTTP, REST, roteamento, middleware | Connect Lab (Node HTTP/Express) | Framework Node.js a decidir no KM One; NestJS no Commerce: testar particularidades dos pipelines |
+| HTTP, REST, roteamento, middleware | Connect Lab (Node HTTP/Express) | NestJS no KM One e Commerce; Node HTTP/Express no Connect Lab: testar particularidades dos pipelines |
 | Autenticação, autorização, BOLA/IDOR, 401/403/404 | KM One HTTP 001–006 (quiz; 004 corrigido) | Teste HTTP real por usuário; isolamento por tenant no Commerce |
 | Persistência e SQL; migrations; integridade | KM One: 4 testes PostgreSQL relatados; SQL histórico do roadmap | Aprender transações, índices, MVCC, isolamento sob pressão real |
 | Idempotência, retries, concorrência de gravação | KM One: contrato de ofertas e testes de repositório | Pedidos e pagamentos Commerce; teste negativo de duplicidade |
