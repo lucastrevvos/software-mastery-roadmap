@@ -1,6 +1,6 @@
 # Engenharia avançada — cobertura obrigatória nos três projetos
 
-**Decisão de produto pedagógico — 02/12/2026.** O currículo de engenharia é único e será realizado **somente** em **Connect Lab (Node.js/TypeScript)**, **KM One (.NET/Android)** e **Trevvos Commerce (NestJS)**. AcervoLab, Engenharia Avançada de 40 semanas e OrderOps são fontes históricas, não cursos paralelos. A trilha **Edge AI · Robotics · Physical AI** foi retirada do roadmap ativo e do site público.
+**Decisão de produto pedagógico — 02/12/2026.** O currículo de engenharia é único e será realizado **somente** em **Connect Lab (Node.js/TypeScript)**, **KM One (Node.js/Android; migração planejada)** e **Trevvos Commerce (NestJS)**. AcervoLab, Engenharia Avançada de 40 semanas e OrderOps são fontes históricas, não cursos paralelos. A trilha **Edge AI · Robotics · Physical AI** foi retirada do roadmap ativo e do site público.
 
 ## Regra sem exceção de currículo, mas sem desperdício na produção
 
@@ -17,7 +17,7 @@
 | ID curricular | Competência avançada | Frente principal | Exercício/entrega exigida para cobertura |
 | --- | --- | --- | --- |
 | ADV-C01 | Complexidade, estruturas de dados, profiling e benchmark | Connect Lab | Comparar implementações sob cargas e analisar custo temporal/memória |
-| ADV-C02 | Runtime profundo, GC, streams, concorrência e paralelismo | Connect Lab → KM One | Diagnosticar starvation/backpressure/CPU-bound e transferir para CLR/Task/ThreadPool |
+| ADV-C02 | Runtime profundo, GC, streams, concorrência e paralelismo | Connect Lab → KM One | Diagnosticar starvation/backpressure/CPU-bound e transferir para diagnóstico de I/O, workers e event loop do backend Node.js |
 | ADV-C03 | SQL avançado, índices e EXPLAIN ANALYZE | KM One | Medir consulta de ofertas com dados sintéticos e justificar índice/plano |
 | ADV-C04 | MVCC, níveis de isolamento, locks e deadlocks | Trevvos Commerce | Simular pedidos concorrentes e reproduzir/prevenir anomalia de transação |
 | ADV-C05 | Transações, integridade, migrações seguras e restore | KM One → Commerce | Testar migração compatível e restaurar backup em instância isolada |
@@ -51,7 +51,7 @@ A trilha Edge AI/Robotics/Physical AI deixa de ser um objetivo ativo. Conteúdos
 
 ## Próximo uso do currículo
 
-- **KM One agora:** teste HTTP real de autenticação/isolamento de ofertas; depois testes negativos de autorização e contratos.
+- **KM One agora:** auditoria .NET somente leitura, escopo do MVP Node.js, contratos e testes críticos de segurança/isolamento; publicar na Azure antes da evolução avançada. [Estratégia](CAREER_STRATEGY.md).
 - **Commerce:** estoque concorrente, transações e arquitetura; inserir os checkpoints de sistemas distribuídos por incrementos.
 - **Connect Lab:** consolidar runtime e usar experiências isoladas para tecnologias avançadas ainda sem uso natural nos produtos.
 
