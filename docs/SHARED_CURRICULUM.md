@@ -1,0 +1,44 @@
+# Currículo transversal — Connect Lab, KM One e Trevvos Commerce
+
+**02/12/2026 | Versão inicial.** Este é o mapa único **do que aprender**, distinto do [perfil/evidências](LEARNING_PROFILE.md) e do [ledger estruturado de conceitos](data/cross-project-competencies.json), que registram **o que foi de fato visto, aplicado e transferido**.
+
+## Princípio central
+
+**Cada fundamento tem um ID conceitual único.** Não devemos criar três aulas de BOLA, paralelismo, idempotência ou TDD porque o problema reaparece em Node, .NET ou NestJS. O problema real define **onde aplicar**; as diferenças de runtime, framework, ORM e cloud definem **o que aprender de novo**. Nenhum projeto fica bloqueado aguardando que outro termine.
+
+| Domínio universal (currículo) | Primeira fonte de evidência conhecida | Próxima aplicação / lacuna |
+| --- | --- | --- |
+| Runtime, stack, heap, GC, event loop, I/O | Connect Lab M01 (nível introdutório) | Diferenças CLR/Task/ThreadPool no KM One; gate completo do Node ainda pendente |
+| Concorrência × paralelismo; workers; atomicidade | Connect Lab M01; concorrência EF Core no KM One | Locks e reservas de estoque no Commerce; transferência sem refazer definição |
+| HTTP, REST, roteamento, middleware | Connect Lab (Node HTTP/Express) | ASP.NET Core e NestJS: testar particularidades dos pipelines |
+| Autenticação, autorização, BOLA/IDOR, 401/403/404 | KM One HTTP 001–006 (quiz; 004 corrigido) | Teste HTTP real por usuário; isolamento por tenant no Commerce |
+| Persistência e SQL; migrations; integridade | KM One: 4 testes PostgreSQL relatados; SQL histórico do roadmap | Aprender transações, índices, MVCC, isolamento sob pressão real |
+| Idempotência, retries, concorrência de gravação | KM One: contrato de ofertas e testes de repositório | Pedidos e pagamentos Commerce; teste negativo de duplicidade |
+| Testes, TDD, doubles, regressões | Connect Lab: primeiros testes/TDD/doubles; KM One: integração | Teste HTTP com autenticação no KM One; Jest em Commerce |
+| Modelagem, invariantes, identidade de domínio | Connect Lab FSM/invariantes; Commerce COM-001 | SKU por tenant COM-002, agregado estoque, invariantes sob concorrência |
+| Clean Architecture, DDD, SOLID, Patterns | Apresentados em AcervoLab/Connect Lab, sem domínio global comprovado | Decisões reais de separação de camadas, resultados, exceptions e módulos |
+| Segurança de aplicação (além de BOLA) | Autenticação HTTP em estudo no KM One | Threat modeling, rate limit, secrets, autorização por função/tenant |
+| Fluxos e integrações (queues, outbox, eventos) | Conceitos pontuais e laboratórios legados | Introduzir quando houver falha real e necessidade no Commerce ou KM One |
+| Git, versionamento, CI/CD e recuperação | KM One Android: RC 1.0.16 gerada pelo Codex com tags e checksums | Reproduzir operação em serviços backend; autoria independente a validar |
+| Observabilidade, incidentes, performance e cloud | PE/OrderOps planejado; aplicativos reais ainda exigem validação | Usar produtos reais; Azure como direção recente a confirmar por projeto antes de provisionar |
+| IA aplicada, copilotos, segurança/LLMOps | KM One possui Copiloto planejado/relatado; fundamentos específicos não conciliados | Introduzir conforme requisito real e qualidade observável |
+
+## Rotina para os três chats
+
+**Antes do desafio:** identificar o conceito e consultar `data/cross-project-competencies.json`. Caso tenha sido visto, usar uma frase (“Isto é BOLA, visto no KM One”) e ir ao **novo problema**; se for stack diferente, abordar só a diferença. Não criar novo quiz básico sobre conceito já reconhecido sem indício de lacuna.
+
+**Durante o desafio:** DECA, um passo por vez; conceito antes da implementação; Runtime Lens em cada exemplo de código e em simulações técnicas quando pertinente. Não antecipar respostas.
+
+**Após evidência:** atualizar **um registro conceitual** com fonte, projeto, data, nível e próximo gate. O progresso específico de Connect Lab, KM One e Commerce continua próprio; atualizar o ledger não implica concluir entregas dos outros projetos. Trabalho do Codex não significa domínio pessoal.
+
+**Se o conhecimento não estiver registrado:** não inventar progresso. Distinguir desconhecido, apresentado, resposta correta, experiência guiada, implementação independente, transferência e retenção.
+
+## Retomadas atuais (fotografia, não sincronização em tempo real)
+
+- **Connect Lab:** o GitHub registrava 56 aulas/desafios introdutórios até 01/12/2026; o avanço posterior relatado ainda requer conciliação com o remoto. Próximo gate: consolidar runtime, especialmente Buffer/módulos/TypeScript e transferência.
+- **KM One:** repositório PostgreSQL testado (4 PASS). O conteúdo conceitual BOLA/401/403/404 já passou por várias perguntas; **não criar mais um desafio de múltipla escolha equivalente ao HTTP 007** apenas para repetir o fundamento. O próximo passo produtivo é preparar um teste HTTP com token ausente e autenticação válida/isolamento.
+- **Trevvos Commerce:** COM-001 reconhecido (estoque central compartilhado); COM-002 SKU único por tenant ainda não confirmado. Ao tratar concorrência, recuperar conhecimentos dos workers/atomics/EF, mas explicar mecanismos reais da persistência em vez de confundir memória compartilhada com transação SQL.
+
+## Limites
+
+Este currículo é **incremental**, não uma importação completa de todos os desafios antigos; ampliar quando um fundamento novo for identificado. A versão remota não dá acesso automático ao código local de nenhum projeto. O acervo antigo de AcervoLab/Production Engineering Lab permanece preservado como referência, **sem ser contado como quarta ou quinta frente ativa**. Atualizar documentos por commit; sem sincronização automática entre abas do ChatGPT e GitHub.
