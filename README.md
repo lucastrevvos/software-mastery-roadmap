@@ -14,6 +14,10 @@ Este repositório é a fonte da verdade para quatro coisas diferentes:
 
 > Curso concluído não significa domínio. Certificado é evidência externa; Mastery Gate é evidência interna.
 
+> **Política atual (02/12/2026):** apenas Connect Lab, KM One e Trevvos Commerce são frentes ativas. [Currículo transversal](docs/SHARED_CURRICULUM.md) · [Cobertura obrigatória das 24 competências avançadas](docs/ADVANCED_COMPETENCY_COVERAGE.md) · [Acervos históricos](docs/LEGACY_TRACKS_MIGRATION.md). Conteúdo avançado será praticado nos três projetos, mesmo quando exigir experimento isolado, sem impor tecnologia injustificada à produção. A trilha Edge AI/Robotics/Physical AI foi retirada do site; histórico Git preservado.
+
+> As seções abaixo sobre AcervoLab, Engenharia Avançada e OrderOps documentam **currículos históricos**, não recomendações para abrir ou continuar projetos paralelos.
+
 ## Production Engineering Lab — OrderOps
 
 Formação DECA de engenharia de produção: Codex entrega um monólito modular incrementalmente; o estudante assume operação, Git avançado, AWS, Terraform, CI/CD, observabilidade, sustentação, segurança, performance, bancos, microserviços, CQRS, MongoDB, Kubernetes e SRE. Produção didática isolada com tráfego sintético, sem staging permanente, mantendo testes e CI efêmero. Incidentes reais no laboratório com limites e rollback.
