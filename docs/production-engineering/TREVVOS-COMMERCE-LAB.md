@@ -22,9 +22,13 @@ Modelar a distinção Produto interno vs Anúncio de canal (um produto pode apar
 | --- | --- | --- |
 | COM-001 | Escolheu B, raciocínio opcional não informado. Identificou estoque físico compartilhado e anúncios com disponibilidade sincronizada. Exemplo simplificado: 50 menos 3 = 47, sem reservas ou alocação por canal; publicação externa pode atrasar. | conceito validado nesta atividade |
 
+| COM-002 | Escolheu C corretamente, mas declarou desconhecer SKU. Unicidade por tenant no catálogo interno compreendida na alternativa; significado de SKU e aplicação em variantes requerem reforço e reteste. | validação parcial; reteste pendente |
+
 ### Decisões e hipóteses de domínio
 - Produto interno e anúncio externo são conceitos distintos. Estoque físico compartilhado no cenário didático; não duplicar saldo por anúncio. Autoridade sobre estoque e política de sincronização precisam ser definidas para o MVP; não pressupor Commerce como fonte universal se houver ERP externo.
 - Disponibilidade desejada e disponibilidade efetivamente publicada podem divergir. Overselling, reservas, idempotência e reconciliação serão estudados quando o fluxo exigir. Nenhuma implementação ou tecnologia adicional aprovada neste experimento.
 
+- SKU (Stock Keeping Unit) é identificador comercial interno de item controlável em estoque; não equivale a ID técnico, GTIN ou ID de anúncio. Variantes comercializáveis podem ter SKUs e saldos distintos. Unicidade por tenant é regra candidata do MVP, não requisito universal; validar escopo com domínio antes de implementar constraints.
+
 ### Próximo passo
-COM-002 — isolamento multi-tenant: duas empresas independentes podem utilizar o mesmo SKU comercial; identificar escopo da identidade e das consultas antes de modelar banco. Proposta inicial de unicidade por tenant para SKU interno no MVP (a validar), identificador interno distinto e autorização por associação do usuário. Não criar entidades/tabelas ainda. Avançar rapidamente para a primeira fatia NestJS, sem repetir fundamentos já validados no Connect Lab. Nenhum módulo dominado.
+COM-002.1 — reforço contextual e reteste: distinguir produto, variante comercializável/SKU e anúncio; prever efeito de venda de uma variante sobre seu estoque e sobre outra variante e outro tenant. Se correto, avançar para primeira fatia vertical e decisões de modelagem no NestJS. Nenhuma implementação ou domínio atribuído; evitar prolongar discovery administrativo.
