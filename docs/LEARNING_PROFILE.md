@@ -6,7 +6,7 @@ Este documento é o **perfil pedagógico de conceitos** usado em paralelo por **
 
 ## Cursos legados absorvidos
 
-Os currículos **AcervoLab Academy**, **Engenharia de Software Avançada · 40 semanas** e o laboratório **Production Engineering / OrderOps** são agora referências históricas, não frentes ativas de estudo. Consultar [a decisão e as lacunas](LEGACY_TRACKS_MIGRATION.md) e o [mapeamento de 312 tópicos e 40 semanas](data/legacy-curriculum-mapping.json) sem contar itens mapeados como aprendidos.
+Os currículos **AcervoLab Academy**, **Engenharia de Software Avançada · 40 semanas** e o laboratório **Production Engineering / OrderOps** são agora referências históricas, não frentes ativas de estudo. **Edge AI · Robotics · Physical AI** foi removido da navegação e do site; seu histórico permanece recuperável no Git. Consultar [a decisão e as lacunas](LEGACY_TRACKS_MIGRATION.md) e o [mapeamento de 312 tópicos e 40 semanas](data/legacy-curriculum-mapping.json) sem contar itens mapeados como aprendidos.
 
 ## Diretriz transversal (obrigatória para tutor e agentes)
 1. **Antes de ensinar**, ler o ledger e o progresso da trilha atual. Procurar o conceito **pelo identificador conceitual**, não pelo nome da linguagem.
@@ -15,6 +15,10 @@ Os currículos **AcervoLab Academy**, **Engenharia de Software Avançada · 40 s
 4. **Sem inflação de domínio:** acerto em múltipla escolha = reconhecimento; execução reportada com Codex = experiência assistida; domínio independente, transferência e retenção exigem evidências adicionais. Usar escala 0–7 do [mastery.json](data/mastery.json) quando houver gate.
 5. **Transferência, não repetição:** explicar diferenças específicas entre Node event loop/worker e Task/ThreadPool do .NET; Jest e xUnit; middleware Express/Nest e ASP.NET Core; transação/constraint independente da stack.
 6. **Registro de avanço:** atualizar o mesmo ID do conceito no JSON, com projeto, data/evidência, status e próximo gate; nunca criar um conceito duplicado porque apareceu em outro produto. Atualizar por commit; **não existe sincronização automática** entre conversas/arquivos locais/GitHub.
+
+## Compromisso de cobertura avançada
+
+A [matriz de 24 competências avançadas](ADVANCED_COMPETENCY_COVERAGE.md) é **obrigatória para aprendizagem e prática** distribuída entre os três projetos, mesmo quando um assunto não seja requisito de produção. Para tópicos sem uso natural, criar exercício técnico isolado e reversível na frente escolhida, sem inventar novo produto e sem prejudicar os usuários reais. O estado de planejamento **não altera níveis de domínio** deste perfil; atualizar apenas após evidência.
 
 ## Projetos ativos
 | Frente | Função pedagógica | Ponto de retomada conhecido |
