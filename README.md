@@ -20,7 +20,7 @@ Este repositório é a fonte da verdade para quatro coisas diferentes:
 
 ## Direção profissional vigente — 02/12/2026
 
-**Node.js/TypeScript como especialidade; Azure como cloud principal; recolocação e entrega real como prioridades.** [Plano estratégico vigente](docs/CAREER_STRATEGY.md). Connect Lab mantém fundamentos, KM One migra para o menor MVP Node.js seguro e evolui em produção, Trevvos Commerce mantém NestJS. C#/.NET é experiência complementar e fica pausado como trilha ativa. O framework do KM One será decidido após auditoria local. Os registros anteriores abaixo são históricos quando divergirem desta política; não representam novas frentes ativas.
+**Node.js/TypeScript como especialidade; Azure como cloud principal; recolocação e entrega real como prioridades.** [Plano estratégico vigente](docs/CAREER_STRATEGY.md). Connect Lab mantém fundamentos, KM One migra para o menor MVP Node.js seguro e evolui em produção, Trevvos Commerce mantém NestJS. C#/.NET é experiência complementar e fica pausado como trilha ativa. NestJS está confirmado desde o MVP do KM One, com TypeScript, pg e PostgreSQL Neon; Connect Lab absorve Node nativo, Express e mecanismos internos do framework. Commerce integrará futuramente a infraestrutura Azure e identidade da Trevvos, sem antecipar implementação. Os registros anteriores abaixo são históricos quando divergirem desta política; não representam novas frentes ativas.
 
 ## Production Engineering Lab — OrderOps
 
