@@ -14,7 +14,9 @@
 - **Engenharia de Software Avançada · 40 semanas:** 5 módulos, 40 semanas. O projeto fictício ServiceOps deixa de ser requisito; seus checkpoints passam a ser referências de competência.
 - **Production Engineering Lab / OrderOps:** referência histórica adicional para operação, incidentes e deploy; **não confundir** seus experimentos já feitos com evidências do Trevvos Commerce. Não iniciar uma quarta produção didática.
 
-**Não excluir** arquivos, teorias, checkpoints, progresso, projetos já criados nem históricos de Git. Arquivar significa não consumir mais agenda nem exigir novo aplicativo. Progresso passado é preservado sem inflar níveis.
+A trilha **Edge AI · Robotics · Physical AI** também saiu do roadmap ativo e da publicação do site; sua página e dados foram retirados, mas podem ser recuperados pelo histórico Git. Não criar **Trevvos PhysicalOps**, ROS ou simulação robótica como quarta frente.
+
+**Não apagar o histórico Git, as evidências e os arquivos dos currículos legados preservados.** Arquivar significa não consumir mais agenda nem exigir novo aplicativo. Progresso passado é preservado sem inflar níveis.
 
 O mapeamento completo e verificável está em [data/legacy-curriculum-mapping.json](data/legacy-curriculum-mapping.json): **312/312 tópicos AcervoLab** e **40/40 semanas Engenharia Avançada** possuem uma frente responsável; isso é alocação curricular, **não cobertura prática concluída**.
 
@@ -36,7 +38,7 @@ O mapeamento completo e verificável está em [data/legacy-curriculum-mapping.js
 
 ## Lacunas reais que não podem desaparecer
 
-O currículo unificado **ainda não comprova** domínio em vários assuntos que apareciam nas grades antigas. Conservar especialmente estes requisitos de competência e introduzi-los no momento oportuno:
+O currículo unificado **ainda não comprova** domínio em vários assuntos que apareciam nas grades antigas. A cobertura agora é **obrigatória como aprendizagem e experimento** nos três projetos, mesmo que a tecnologia não seja usada em produção. O plano de 24 competências, com frente aplicadora e evidência exigida, está em [ADVANCED_COMPETENCY_COVERAGE.md](ADVANCED_COMPETENCY_COVERAGE.md). Conservar especialmente:
 
 - **Bancos avançados:** transações/isolamento, MVCC, índices e plano de execução, locks/deadlocks, migrações seguras e restore.
 - **Engenharia de testes:** testes de contrato, propriedades, mutação, concorrência e segurança negativa.
@@ -46,12 +48,12 @@ O currículo unificado **ainda não comprova** domínio em vários assuntos que 
 - **IA:** testes e avaliação de qualidade (evals), grounding/RAG se necessário, segurança de ferramentas, MCP, custos e LLMOps.
 - **Fundamentos gerais:** complexidade e estruturas de dados além de exercícios introdutórios; matemática/estatística necessária para dados e avaliações.
 
-**Contextuais, não obrigatórios:** Oracle/PLSQL, treinamento profundo de modelos Python, Flutter, extração de microserviços, CQRS persistente e Kubernetes. Guardar como referência; só trazer para os três projetos se houver necessidade real ou objetivo profissional explícito. Não confundir "não prioritário" com "aprendido".
+**Regra atualizada:** Kubernetes, CQRS, MongoDB, arquitetura de microserviços, práticas de ML/LLMOps e engenharia distribuída **serão estudados e praticados**. Quando injustificados em produção, usar experimentos de baixo risco nos próprios projetos, com ADR e testes; não implantar tecnologias só para cumprir checklist. Oracle/PLSQL, Flutter e especialização específica em robótica permanecem fora das competências avançadas prioritárias, a menos que uma futura decisão altere o escopo. Não confundir planejamento com aprendizagem concluída.
 
 ## Regra de operação para todos os chats/agentes
 
 1. Consultar [LEARNING_PROFILE.md](LEARNING_PROFILE.md), [SHARED_CURRICULUM.md](SHARED_CURRICULUM.md) e [data/cross-project-competencies.json](data/cross-project-competencies.json) antes de propor aula/desafio.
-2. Consultar este mapa somente quando surgir tema do acervo. **Não importar 352 itens como 352 aulas obrigatórias.**
+2. Consultar este mapa ao escolher desafios e checkpoints. **Todos os 24 blocos avançados da matriz precisam de prática; não importar 352 itens como 352 aulas repetidas.**
 3. Conceito já reconhecido: recordar em uma frase e avançar à implementação ou particularidade da stack. Novo conceito: DECA completo e gradual.
 4. Registrar aplicação e evidência no **mesmo ID conceitual**; trabalho feito pelo Codex não significa competência pessoal demonstrada.
 5. Tarefas de produto continuam no repositório correspondente; currículo central indica competências, lacunas e transferências. Nenhuma sincronização automática é presumida.
