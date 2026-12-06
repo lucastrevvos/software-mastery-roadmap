@@ -1,0 +1,217 @@
+{
+  "version": "0.1.0",
+  "status": "provisional",
+  "language": "pt-BR",
+  "estimatedHours": 2320,
+  "note": "Horas planejadas de estudo total, não créditos reconhecidos. Ementas, pré-requisitos detalhados e avaliações serão especificados e revisados antes da oferta de cada disciplina.",
+  "semesters": [
+    {
+      "semester": 1,
+      "title": "Fundamentos",
+      "courses": [
+        {
+          "id": "MAT101",
+          "name": "Pré-cálculo e cálculo I",
+          "hours": 80
+        },
+        {
+          "id": "MAT102",
+          "name": "Matemática discreta e provas",
+          "hours": 60
+        },
+        {
+          "id": "CS101",
+          "name": "Python científico e algoritmos",
+          "hours": 80
+        },
+        {
+          "id": "AI101",
+          "name": "Introdução à IA, busca e representação",
+          "hours": 60
+        }
+      ]
+    },
+    {
+      "semester": 2,
+      "title": "Matemática e computação científica",
+      "courses": [
+        {
+          "id": "MAT201",
+          "name": "Cálculo multivariável",
+          "hours": 80
+        },
+        {
+          "id": "MAT202",
+          "name": "Álgebra linear",
+          "hours": 80
+        },
+        {
+          "id": "STA201",
+          "name": "Probabilidade e estatística",
+          "hours": 80
+        },
+        {
+          "id": "CS201",
+          "name": "Estruturas de dados e complexidade",
+          "hours": 60
+        }
+      ]
+    },
+    {
+      "semester": 3,
+      "title": "Aprendizado de máquina",
+      "courses": [
+        {
+          "id": "MAT301",
+          "name": "Otimização e métodos numéricos",
+          "hours": 80
+        },
+        {
+          "id": "AI301",
+          "name": "Aprendizado supervisionado",
+          "hours": 80
+        },
+        {
+          "id": "AI302",
+          "name": "Aprendizado não supervisionado",
+          "hours": 60
+        },
+        {
+          "id": "DATA301",
+          "name": "Engenharia de dados e experimentação",
+          "hours": 60
+        }
+      ]
+    },
+    {
+      "semester": 4,
+      "title": "Aprendizado profundo",
+      "courses": [
+        {
+          "id": "AI401",
+          "name": "Redes neurais e diferenciação automática",
+          "hours": 80
+        },
+        {
+          "id": "AI402",
+          "name": "Visão computacional",
+          "hours": 60
+        },
+        {
+          "id": "AI403",
+          "name": "Processamento de linguagem natural",
+          "hours": 60
+        },
+        {
+          "id": "AI404",
+          "name": "Avaliação, causalidade e confiabilidade",
+          "hours": 60
+        }
+      ]
+    },
+    {
+      "semester": 5,
+      "title": "Modelos de fundação",
+      "courses": [
+        {
+          "id": "AI501",
+          "name": "Transformers e modelos de linguagem",
+          "hours": 80
+        },
+        {
+          "id": "AI502",
+          "name": "Modelos generativos e multimodais",
+          "hours": 80
+        },
+        {
+          "id": "AI503",
+          "name": "Treinamento, adaptação e inferência",
+          "hours": 80
+        },
+        {
+          "id": "SYS501",
+          "name": "Computação paralela e aceleradores",
+          "hours": 60
+        }
+      ]
+    },
+    {
+      "semester": 6,
+      "title": "Engenharia de sistemas de IA",
+      "courses": [
+        {
+          "id": "SYS601",
+          "name": "Sistemas distribuídos e serving",
+          "hours": 80
+        },
+        {
+          "id": "AI601",
+          "name": "Recuperação de informação e RAG",
+          "hours": 60
+        },
+        {
+          "id": "AI602",
+          "name": "Agentes, planejamento e ferramentas",
+          "hours": 60
+        },
+        {
+          "id": "SYS602",
+          "name": "MLOps, LLMOps e observabilidade",
+          "hours": 80
+        }
+      ]
+    },
+    {
+      "semester": 7,
+      "title": "Tópicos avançados",
+      "courses": [
+        {
+          "id": "AI701",
+          "name": "Aprendizado por reforço e decisão",
+          "hours": 80
+        },
+        {
+          "id": "AI702",
+          "name": "Robótica, percepção e Edge AI",
+          "hours": 60
+        },
+        {
+          "id": "AI703",
+          "name": "Segurança, privacidade e governança",
+          "hours": 60
+        },
+        {
+          "id": "RES701",
+          "name": "Métodos de pesquisa e reprodução científica",
+          "hours": 80
+        }
+      ]
+    },
+    {
+      "semester": 8,
+      "title": "Pesquisa e integração",
+      "courses": [
+        {
+          "id": "RES801",
+          "name": "Seminários e leitura crítica",
+          "hours": 60
+        },
+        {
+          "id": "RES802",
+          "name": "Projeto final: pesquisa ou engenharia",
+          "hours": 160
+        },
+        {
+          "id": "SYS801",
+          "name": "Economia, impacto e operação de IA",
+          "hours": 60
+        },
+        {
+          "id": "EL801",
+          "name": "Eletiva orientada",
+          "hours": 60
+        }
+      ]
+    }
+  ]
+}
