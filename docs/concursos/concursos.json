@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastVerified": "2026-12-02",
-  "lastVerifiedLabel": "02/12/2026",
+  "lastVerified": "2026-12-06",
+  "lastVerifiedLabel": "06/12/2026",
   "sourcesNote": "O radar é atualizado por verificações periódicas; não consulta bancas em tempo real ao abrir a página. Sempre confirme condições e prazos no edital.",
   "contests": [
     {
@@ -19,7 +19,7 @@
       "vacancies": "20 vagas + 80 CR em Florianópolis (referência de planejamento)",
       "source": "https://conhecimento.fgv.br/concursos/dataprev26",
       "priority": "Consultar resultado individual e classificação",
-      "notes": "Gabarito oficial PRELIMINAR publicado em 13/10/2026. Recursos de 14 a 15/10, prazo encerrado. 2ª retificação publicada em 04/11: vagas adicionais de reserva indígena/quilombola com distribuição dinâmica nacional e novas datas de avaliações; resultado da prova objetiva e respostas aos recursos publicados pela FGV em 18/11/2026; documentos de convocação para avaliações complementares também publicados em 18/11. Não foi possível extrair a lista completa ou confirmar classificação individual de Desenvolvimento de Software em Florianópolis. FGV publicou explicitamente Gabarito Oficial Definitivo da Prova Objetiva e Consulta individual — Resultado da Prova Objetiva em 19/11/2026. Conteúdo do gabarito por tipo e classificação individual ainda não conferidos. Estimativa pessoal Tipo 1: 37/70 e 59,5/115 (cartão a conferir). Resultado previsto para 14/01/2027. Comunicado FGV de 26/11: CCI disponível a partir de 30/11 para procedimentos complementares de 06/12; não constitui nova classificação. Em 30/11 a FGV publicou o link Consulta ao local para os procedimentos complementares; verificado em 01/12. Sem nova classificação final identificada. FGV identificou erro material no CCI da avaliação biopsicossocial de 06/12; candidatos devem consultar novamente o cartão. Local permanece inalterado. Não é nova classificação. Fonte: https://conhecimento.fgv.br/sites/default/files/concursos/01.12-comunicado.pdf",
+      "notes": "Gabarito oficial PRELIMINAR publicado em 13/10/2026. Recursos de 14 a 15/10, prazo encerrado. 2ª retificação publicada em 04/11: vagas adicionais de reserva indígena/quilombola com distribuição dinâmica nacional e novas datas de avaliações; resultado da prova objetiva e respostas aos recursos publicados pela FGV em 18/11/2026; documentos de convocação para avaliações complementares também publicados em 18/11. Não foi possível extrair a lista completa ou confirmar classificação individual de Desenvolvimento de Software em Florianópolis. FGV publicou explicitamente Gabarito Oficial Definitivo da Prova Objetiva e Consulta individual — Resultado da Prova Objetiva em 19/11/2026. Conteúdo do gabarito por tipo e classificação individual ainda não conferidos. Estimativa pessoal Tipo 1: 37/70 e 59,5/115 (cartão a conferir). Resultado previsto para 14/01/2027. Comunicado FGV de 26/11: CCI disponível a partir de 30/11 para procedimentos complementares de 06/12; não constitui nova classificação. Em 30/11 a FGV publicou o link Consulta ao local para os procedimentos complementares; verificado em 01/12. Sem nova classificação final identificada. FGV identificou erro material no CCI da avaliação biopsicossocial de 06/12; candidatos devem consultar novamente o cartão. Local permanece inalterado. Não é nova classificação. Fonte: https://conhecimento.fgv.br/sites/default/files/concursos/01.12-comunicado.pdf Em 04/12/2026 a FGV atualizou o Resultado da Prova Objetiva originalmente publicado em 18/11, conforme indicação expressa na página oficial, verificada em 06/12. Alterações específicas em Desenvolvimento de Software/Florianópolis e classificação individual não confirmadas.",
       "userStage": "prova realizada; resultado objetivo 18/11 e consulta individual 19/11 disponíveis",
       "verified": true
     },
@@ -1853,6 +1853,11 @@
       "name": "IMA/SC — resultado de isenção e recursos até 02/12",
       "note": "Resultado da isenção publicado em 30/11; recursos de 01 a 02/12, respostas em 08/12. Inscrições até 14/12 e pagamento até 15/12.",
       "url": "https://furb.selecao.net.br/informacoes/584/"
+    },
+    {
+      "name": "Dataprev 2026 — resultado objetivo atualizado em 04/12",
+      "note": "FGV confirma atualização do documento de resultado objetivo em 04/12/2026. Não equivale a classificação final; alterações individuais não verificadas.",
+      "url": "https://conhecimento.fgv.br/concursos/dataprev26"
     }
   ]
 }
