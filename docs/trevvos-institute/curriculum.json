@@ -1,0 +1,473 @@
+{
+  "versao": "1.0",
+  "formacao": "Trevvos Institute of Computer Science",
+  "status": "Planejada",
+  "inicio": "Após a prova do IMA-SC prevista para 14/02/2027; confirmar calendário e disponibilidade",
+  "horas": 3200,
+  "periodos": [
+    {
+      "periodo": 1,
+      "titulo": "Fundamentos",
+      "horas": 400,
+      "projeto": "Simulador de circuitos ou máquina binária simples.",
+      "disciplinas": [
+        {
+          "codigo": "CC101",
+          "nome": "Fundamentos matemáticos e lógica",
+          "horas": 80,
+          "pre_requisitos": "—",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC102",
+          "nome": "Cálculo I",
+          "horas": 80,
+          "pre_requisitos": "CC101 (diagnóstico suficiente)",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC103",
+          "nome": "Programação e abstração",
+          "horas": 80,
+          "pre_requisitos": "—",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC104",
+          "nome": "Organização digital de computadores",
+          "horas": 80,
+          "pre_requisitos": "—",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC105",
+          "nome": "Introdução à computação, ética e comunicação científica",
+          "horas": 80,
+          "pre_requisitos": "—",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        }
+      ]
+    },
+    {
+      "periodo": 2,
+      "titulo": "Estruturas e matemática",
+      "horas": 400,
+      "projeto": "Biblioteca de estruturas de dados e benchmarks.",
+      "disciplinas": [
+        {
+          "codigo": "CC201",
+          "nome": "Matemática discreta",
+          "horas": 80,
+          "pre_requisitos": "CC101",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC202",
+          "nome": "Cálculo II",
+          "horas": 80,
+          "pre_requisitos": "CC102",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC203",
+          "nome": "Álgebra linear",
+          "horas": 80,
+          "pre_requisitos": "CC101",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC204",
+          "nome": "Estruturas de dados",
+          "horas": 80,
+          "pre_requisitos": "CC103",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC205",
+          "nome": "Arquitetura de computadores e linguagem de máquina",
+          "horas": 80,
+          "pre_requisitos": "CC104",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        }
+      ]
+    },
+    {
+      "periodo": 3,
+      "titulo": "Sistemas e algoritmos",
+      "horas": 400,
+      "projeto": "Shell simplificado e escalonador simulado.",
+      "disciplinas": [
+        {
+          "codigo": "CC301",
+          "nome": "Projeto e análise de algoritmos",
+          "horas": 80,
+          "pre_requisitos": "CC201, CC204",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC302",
+          "nome": "Probabilidade e estatística",
+          "horas": 80,
+          "pre_requisitos": "CC201, CC102",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC303",
+          "nome": "Sistemas operacionais",
+          "horas": 80,
+          "pre_requisitos": "CC205, CC204",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC304",
+          "nome": "Banco de dados e modelagem relacional",
+          "horas": 80,
+          "pre_requisitos": "CC204",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC305",
+          "nome": "Paradigmas de programação",
+          "horas": 80,
+          "pre_requisitos": "CC103",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        }
+      ]
+    },
+    {
+      "periodo": 4,
+      "titulo": "Computação teórica e redes",
+      "horas": 400,
+      "projeto": "Servidor de rede e analisador de linguagem formal.",
+      "disciplinas": [
+        {
+          "codigo": "CC401",
+          "nome": "Linguagens formais e autômatos",
+          "horas": 80,
+          "pre_requisitos": "CC201",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC402",
+          "nome": "Redes de computadores",
+          "horas": 80,
+          "pre_requisitos": "CC303",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC403",
+          "nome": "Métodos numéricos",
+          "horas": 80,
+          "pre_requisitos": "CC202, CC203",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC404",
+          "nome": "Engenharia de software e testes",
+          "horas": 80,
+          "pre_requisitos": "CC103, CC204",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC405",
+          "nome": "Interação humano-computador e acessibilidade",
+          "horas": 80,
+          "pre_requisitos": "CC103",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        }
+      ]
+    },
+    {
+      "periodo": 5,
+      "titulo": "Infraestrutura computacional",
+      "horas": 400,
+      "projeto": "Interpretador ou compilador de uma linguagem pequena.",
+      "disciplinas": [
+        {
+          "codigo": "CC501",
+          "nome": "Computabilidade e complexidade",
+          "horas": 80,
+          "pre_requisitos": "CC301, CC401",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC502",
+          "nome": "Compiladores e interpretadores",
+          "horas": 80,
+          "pre_requisitos": "CC305, CC401",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC503",
+          "nome": "Concorrência e paralelismo",
+          "horas": 80,
+          "pre_requisitos": "CC303",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC504",
+          "nome": "Segurança computacional",
+          "horas": 80,
+          "pre_requisitos": "CC302, CC402",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC505",
+          "nome": "Computação gráfica",
+          "horas": 80,
+          "pre_requisitos": "CC203, CC204",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        }
+      ]
+    },
+    {
+      "periodo": 6,
+      "titulo": "Sistemas inteligentes e distribuídos",
+      "horas": 400,
+      "projeto": "Banco de dados simplificado com replicação experimental.",
+      "disciplinas": [
+        {
+          "codigo": "CC601",
+          "nome": "Inteligência artificial",
+          "horas": 80,
+          "pre_requisitos": "CC301, CC302",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC602",
+          "nome": "Aprendizado de máquina",
+          "horas": 80,
+          "pre_requisitos": "CC203, CC302, CC403",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC603",
+          "nome": "Sistemas distribuídos",
+          "horas": 80,
+          "pre_requisitos": "CC402, CC503",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC604",
+          "nome": "Implementação de bancos de dados",
+          "horas": 80,
+          "pre_requisitos": "CC304, CC303",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC605",
+          "nome": "Otimização e pesquisa operacional",
+          "horas": 80,
+          "pre_requisitos": "CC203, CC301",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        }
+      ]
+    },
+    {
+      "periodo": 7,
+      "titulo": "Pesquisa e engenharia avançada",
+      "horas": 400,
+      "projeto": "Protocolo de pesquisa e experimento reproduzível.",
+      "disciplinas": [
+        {
+          "codigo": "CC701",
+          "nome": "Aprendizado profundo e modelos de linguagem",
+          "horas": 80,
+          "pre_requisitos": "CC602",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC702",
+          "nome": "Métodos formais e verificação",
+          "horas": 80,
+          "pre_requisitos": "CC401, CC501",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC703",
+          "nome": "Engenharia experimental e metodologia de pesquisa",
+          "horas": 80,
+          "pre_requisitos": "CC302",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC704",
+          "nome": "Optativa avançada I",
+          "horas": 80,
+          "pre_requisitos": "—",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC705",
+          "nome": "Projeto científico I",
+          "horas": 80,
+          "pre_requisitos": "CC703 (concomitante)",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        }
+      ]
+    },
+    {
+      "periodo": 8,
+      "titulo": "Síntese",
+      "horas": 400,
+      "projeto": "Sistema computacional original e defesa.",
+      "disciplinas": [
+        {
+          "codigo": "CC801",
+          "nome": "Computação de alto desempenho",
+          "horas": 80,
+          "pre_requisitos": "CC503, CC403",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC802",
+          "nome": "Optativa avançada II",
+          "horas": 80,
+          "pre_requisitos": "—",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC803",
+          "nome": "Laboratório de sistemas e avaliação empírica",
+          "horas": 80,
+          "pre_requisitos": "CC603, CC703",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC804",
+          "nome": "Projeto científico II",
+          "horas": 80,
+          "pre_requisitos": "CC705",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        },
+        {
+          "codigo": "CC805",
+          "nome": "Trabalho final e defesa",
+          "horas": 80,
+          "pre_requisitos": "CC804 (concomitante)",
+          "status": "Não iniciada",
+          "horas_realizadas": 0,
+          "nota": null,
+          "evidencia": null
+        }
+      ]
+    }
+  ]
+}
