@@ -18,6 +18,12 @@ Este repositório é a fonte da verdade para quatro coisas diferentes:
 
 > As seções abaixo sobre AcervoLab, Engenharia Avançada e OrderOps documentam **currículos históricos**, não recomendações para abrir ou continuar projetos paralelos.
 
+## Trevvos Institute of Computer Science — planejado para após o IMA
+
+Formação acadêmica independente em Ciência da Computação: oito períodos, 40 disciplinas, 3.200 horas planejadas e oito projetos integradores. A primeira sessão será o diagnóstico CC101, somente após a prova do IMA-SC prevista para 14/02/2027. Nenhuma disciplina iniciada. Sem reconhecimento pelo MEC; fora do catálogo de credenciais oficiais e sem competir com as frentes ativas antes da prova.
+
+- [Ambiente acadêmico](https://lucastrevvos.github.io/software-mastery-roadmap/trevvos-institute/) · [Matriz e pré-requisitos](docs/trevvos-institute/curriculum.json) · [Histórico](docs/trevvos-institute/historico.csv).
+
 ## Direção profissional vigente — 02/12/2026
 
 **Node.js/TypeScript como especialidade; Azure como cloud principal; recolocação e entrega real como prioridades.** [Plano estratégico vigente](docs/CAREER_STRATEGY.md). Connect Lab mantém fundamentos, KM One migra para o menor MVP Node.js seguro e evolui em produção, Trevvos Commerce mantém NestJS. C#/.NET é experiência complementar e fica pausado como trilha ativa. NestJS está confirmado desde o MVP do KM One, com TypeScript, pg e PostgreSQL Neon; Connect Lab absorve Node nativo, Express e mecanismos internos do framework. Commerce integrará futuramente a infraestrutura Azure e identidade da Trevvos, sem antecipar implementação. Os registros anteriores abaixo são históricos quando divergirem desta política; não representam novas frentes ativas.
