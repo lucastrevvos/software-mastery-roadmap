@@ -46,3 +46,25 @@ Modelar a distinção Produto interno vs Anúncio de canal (um produto pode apar
 
 ### Próximo passo
 COM-006 — bootstrap e baseline de compilação: ler src/main.ts, src/app.module.ts e tsconfig.build.json; executar npm run build e listar dist (se build passar). Interpretar entrypoint, root module, criação da aplicação e início do listener; não iniciar servidor antes de confirmar binding/porta; não editar ou versionar ainda. Em etapa seguinte, validar unit/E2E/lint e preparar .gitignore/Git. Estudante executa e envia evidências. Nenhum domínio integral atribuído.
+
+## Retomada de produto — 16/12/2026
+Usuário alterou explicitamente o método para execução direta pelo ChatGPT no GitHub, como KM One backend e Trevvos GTA: branches curtas, PRs, testes/CI, homologação pelo proprietário nos marcos, correção de falhas e evolução incremental. Esta decisão supera a exigência anterior de implementação manual do Commerce; preservar DECA contextual e Connect Lab independente. Não registrar domínio por implementação delegada. Produto comercial real, NestJS/AWS independente da Azure existente. Não modificar KM One, Trevvos Platform ou OrderOps por esta iniciativa.
+### Inventário confirmado
+- Scaffold local de 02/12/2026 reportado em C:/dev/PROJETOS/trevvos-commerce: NestJS 12, Node 24, ESM, TypeScript, Vitest, Oxlint, lockfile. COM-006 não executado/confirmado. Estado local atual não acessível.
+- Busca de repositórios GitHub acessíveis por commerce não retornou resultados; lista do proprietário não mostrou trevvos-commerce. Não afirmar inexistência absoluta. Conector disponível não oferece criação de repositório. Proprietário deve criar repositório privado separado e conectar o scaffold existente, com .gitignore e revisão antes de publicar; não copiar segredos.
+- README main de lucastrevvos/trevvos-platform confirma backend legado arquivado e frontends Azure preservados. Não usar esse repositório como destino do Commerce.
+- Site oficial https://www.trevvos.com.br/ revisado: produto em desenvolvimento; catálogo/vendas, atendimento e agentes; Mercado Livre e Nuvemshop prioridade MVP, dependentes de APIs e aprovação. Demonstração fictícia.
+### Backlog de entregas proposto (sem implementação ainda)
+| Marco | Entrega | Aceite mínimo |
+| --- | --- | --- |
+| TC-000 | Repositório privado e importação do scaffold | main acessível; lockfile versionado; sem segredos/node_modules; baseline preservada |
+| TC-001 | Fundação e CI | build, lint, testes unitários/E2E; configuração validada; liveness; README e ADRs; PR com CI verde |
+| TC-002 | Persistência e identidade/tenancy | PostgreSQL/migrations, autenticação e membership; testes de isolamento e autorização; não confiar em tenant do cliente |
+| TC-003 | Catálogo e variantes | CRUD mínimo, SKU único por tenant, preços em moeda/inteiros ou decimal adequado, constraints, testes de concorrência e isolamento |
+| TC-004 | Estoque e painel funcional | movimentos rastreáveis, saldos e proteção contra negativos; frontend de cadastro/listagem e estoque; homologação local |
+| TC-005 | Primeira publicação AWS restrita | decisão de custo e arquitetura aprovada; IaC, CI/CD, TLS, secrets, backups/restore, observabilidade, rollback; dados sintéticos |
+| TC-006 | Motor de integrações | contratos, OAuth, webhooks, idempotência, retries, reconciliação e adaptadores simulados; sem credenciais reais |
+| TC-007 | Mercado Livre/Nuvemshop e vendas | APIs oficiais e permissões verificadas; homologação por canal; pedidos, métricas e sincronização |
+| TC-008 | Atendimento e IA | etapas independentes após MVP; integrações oficiais, segurança, auditoria e aprovação de ações |
+### Próxima ação efetiva
+TC-000: proprietário cria/importa o repositório privado lucastrevvos/trevvos-commerce (nome proposto) e confirma acesso ao GitHub. Então inspeção do código real, PR TC-001 sem tocar main diretamente; não declarar CI verde sem evidência. Nenhum recurso pago ou integração externa criada. Incidentes apenas em ambiente isolado, nunca clientes reais.
